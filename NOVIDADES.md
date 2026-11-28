@@ -4,6 +4,18 @@
 
 O que o Charretecord tem de diferente do Discord e o histórico de tudo o que mudou em cada versão. Dentro do app, a janela de novidades abre sozinha depois de cada atualização (e em Configurações → Plugins → CharreteLive → **Novidades do Charretecord**).
 
+## Conheça a Cha-chan
+
+<p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Conheça a Cha-chan"></p>
+
+A Charrete-chan, ou só Cha-chan, é a nova cara do Charretecord: de óculos escuros, chifres e sempre na estica. Ela aparece ao lado do nome de quem usa o Charretecord e no botão com o rosto dela na barra do topo, que abre a janela dela.
+
+Ela é um bichinho virtual: precisa de você numa call de voz no Charretecord pelo menos 30 minutos por dia para continuar viva. Hambúrguer enche a barriga; cerveja, carinho e brincadeiras deixam ela feliz; e ela dorme para recuperar a energia. A janela dela mostra a ofensiva de dias seguidos, um diário e quantos dias faltam para as próximas skins.
+
+Solta na área de trabalho, ela anda pela tela, sobe nas suas janelas, senta na borda delas com as pernas para fora, espia por trás, come e bebe com animação e pode ser pega pelo topete e jogada longe.
+
+Experimental: com a reação a eventos de tela ligada, ela percebe quando você morre no Bloodborne (bbport) e ri da sua cara.
+
 ## A mais que o Discord
 
 <table>
@@ -40,19 +52,31 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
-### 1.7.18 · Cha-chan não perde uma morte
+### 1.7.19 · Volume da risada e Novidades à mão · Atualização
+
+<sub>28/11/2026</sub>
+
+*Botão de Novidades na barra do topo, volume da risada da Cha-chan, os 30 minutos dela contados em call e a correção da risada fora de hora.*
+
+#### Novidades
+
+- Botão de Novidades na barra do topo, ao lado do botão de atualizações: abre as notas de atualização na hora, sem passar pelas opções. Fica destacado quando há uma versão que você ainda não viu.
+- Volume da risada da Cha-chan, na janela dela, junto da reação a eventos de tela.
+
+#### Melhorias
+
+- Os 30 minutos por dia que a Cha-chan precisa para continuar viva agora contam só com você numa call de voz no Charretecord, não basta estar online.
+- As notas de atualização agora mostram o anúncio da Cha-chan no topo e, embaixo, as atualizações e os hotfixes desde que ela chegou.
+
+#### Correções
+
+- A Cha-chan não ri mais ao ser solta na área de trabalho: a risada só toca quando ela reage à sua morte, e só com a reação a eventos de tela ligada.
+
+### 1.7.18 · Cha-chan não perde uma morte · Hotfix
 
 <sub>27/11/2026</sub>
 
-<p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Cha-chan"></p>
-
 *A reação da Cha-chan à tela de morte do Bloodborne agora reconhece a tela como ela aparece no jogo.*
-
-#### Agora ela vê de verdade
-
-A Cha-chan reconhece o "YOU DIED" e o "MORREU" na posição em que o Bloodborne mostra (centralizado, mais para cima), sobre qualquer cenário: escuro, claro, com névoa ou com uma tocha atrás das letras.
-
-A leitura da tela também ficou mais leve. Para ligar: janela da Cha-chan → Reação a eventos de tela.
 
 #### Melhorias
 
@@ -62,21 +86,11 @@ A leitura da tela também ficou mais leve. Para ligar: janela da Cha-chan → Re
 
 - Reação a eventos de tela: a tela de morte do Bloodborne é reconhecida em qualquer altura da tela e com o texto em português ("MORREU") ou inglês ("YOU DIED"), independente do cenário atrás das letras.
 
-### 1.7.17 · Cha-chan assiste você morrer
+### 1.7.17 · Cha-chan assiste você morrer · Atualização
 
 <sub>26/11/2026</sub>
 
-<p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Cha-chan"></p>
-
 *Reação a eventos de tela (experimental): a Cha-chan percebe quando você morre no Bloodborne e ri da sua cara.*
-
-#### Morreu? Ela viu.
-
-Com a nova reação a eventos de tela ligada, a Cha-chan fica de olho no Bloodborne (bbport) e, quando aparece a tela de morte, em inglês ou português, ela aparece rindo e apontando para você, com direito a risada.
-
-Se ela estiver guardada, aparece só para rir e vai embora em seguida. Na janela dela, um contador mostra quantas mortes ela já viu.
-
-A função é experimental e vem desligada: ligue em Cha-chan → Reação a eventos de tela. Só a faixa do meio da janela do jogo é lida, na hora, e nada é salvo ou enviado. Desligando, o processo que olha a tela fecha na hora.
 
 #### Novidades
 
@@ -87,39 +101,21 @@ A função é experimental e vem desligada: ligue em Cha-chan → Reação a eve
 
 - A leitura da tela usa pouco do PC: só a faixa do meio da janela do jogo, algumas vezes por segundo, e só com o jogo em primeiro plano. Funciona em janela ou tela cheia sem bordas.
 
-### 1.7.16 · Cha-chan inteira no colo
+### 1.7.16 · Cha-chan inteira no colo · Hotfix
 
 <sub>26/11/2026</sub>
 
-<p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Cha-chan"></p>
-
 *Correção na Cha-chan segurada pelo topete.*
-
-#### Pega pelo topete, com jeitinho
-
-Segurada pelo mouse, a Cha-chan agora aparece inteira, pendurada pelo topete até você soltar.
-
-Lembrete: ela precisa de você no Charretecord pelo menos 30 minutos por dia. Dá um hambúrguer, uma cerveja ou uma brincadeira de vez em quando e deixa ela dormir quando estiver cansada.
 
 #### Correções
 
 - A Cha-chan aparece inteira enquanto é segurada pelo topete na área de trabalho (antes, a parte de baixo ficava cortada).
 
-### 1.7.15 · Cha-chan ganha vida
+### 1.7.15 · Cha-chan ganha vida · Atualização
 
 <sub>26/11/2026</sub>
 
-<p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Cha-chan"></p>
-
 *A Cha-chan agora anda, come, bebe e senta na borda das suas janelas com animações, e o bichinho virtual ganhou energia, brincadeiras, ofensiva e diário.*
-
-#### Mais viva do que nunca
-
-Solta na área de trabalho, a Cha-chan agora caminha de verdade, come o hambúrguer e vira a cerveja com animação própria. Em cima de uma janela, ela senta na borda com as pernas para fora, balança os pés, espia por trás dela e às vezes deita ali mesmo para tirar um cochilo.
-
-Para levar a Cha-chan a outro lugar, pegue ela pelo topete: ela fica pendurada enquanto você arrasta.
-
-Na janela dela, o bichinho virtual ganhou energia e sono, brincadeiras, carinho, a ofensiva de dias seguidos, a contagem para as próximas skins e um diário com o que ela fez.
 
 #### Novidades
 
@@ -133,23 +129,11 @@ Na janela dela, o bichinho virtual ganhou energia e sono, brincadeiras, carinho,
 
 - O menu do botão direito na Cha-chan ganhou Brincar e Dormir/Acordar.
 
-### 1.7.14 · Conheça a Cha-chan
+### 1.7.14 · Conheça a Cha-chan · Atualização
 
 <sub>25/11/2026</sub>
 
-<p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Cha-chan"></p>
-
 *O Charretecord ganhou uma mascote nova: a Cha-chan, que mora no app e pode passear pela sua área de trabalho.*
-
-#### Cha-chan chegou
-
-A Charrete-chan, ou só Cha-chan, é a nova cara do Charretecord: de óculos escuros, chifres e sempre na estica. Ela agora aparece ao lado do nome de quem usa o Charretecord, nas notas de atualização e na barra do topo.
-
-Ela também é um bichinho virtual. Para continuar viva, precisa de você no Charretecord pelo menos 30 minutos por dia. Hambúrguer enche a barriga e cerveja deixa ela feliz.
-
-Solte a Cha-chan na área de trabalho e ela passeia pela tela, sobe nas suas janelas e vai junto quando você arrasta uma delas. Dá para fazer carinho, pegar com o mouse e jogar.
-
-Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver, mais visuais desbloqueia.
 
 #### Novidades
 
@@ -162,7 +146,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - O ícone ao lado do nome de quem usa o Charretecord agora é a Cha-chan.
 
-### 1.7.13 · Áudio da live por aplicativo
+### 1.7.13 · Áudio da live por aplicativo · Atualização
 
 <sub>25/11/2026</sub>
 
@@ -177,7 +161,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Transmitindo a tela inteira, vai todo o som do PC, menos o do Charretecord (vozes da chamada e lives que você está assistindo).
 - Na lista de voz, o indicador de quem está assistindo aparece só em quem está vendo a sua live.
 
-### 1.7.12 · Voz mais estável
+### 1.7.12 · Voz mais estável · Atualização
 
 <sub>25/11/2026</sub>
 
@@ -189,7 +173,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Limite de upload das lives: a soma do que vai para todos os espectadores fica em até 10 Mbps por padrão, dividida entre eles e reajustada quando alguém entra ou sai, preservando a qualidade da sua voz na chamada. Ajustável em Plugins → CharreteLive.
 - Ao fim da chamada ou da live, os ajustes de energia do Windows voltam exatamente ao estado anterior.
 
-### 1.7.11 · Áudio de voz e desempenho
+### 1.7.11 · Áudio de voz e desempenho · Atualização
 
 <sub>25/11/2026</sub>
 
@@ -205,7 +189,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Volume de voz acima de 100% mais estável: o dispositivo de saída de áudio não é mais reconfigurado a cada atualização.
 - Menor uso de memória: a detecção de jogos só funciona durante as chamadas (cerca de 80 MB a menos fora delas), e a soundboard mantém na memória apenas os últimos sons tocados.
 
-### 1.7.10 · Atualização de segurança
+### 1.7.10 · Atualização de segurança · Atualização
 
 <sub>23/11/2026</sub>
 
@@ -234,7 +218,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Código da sala com 8 caracteres, para conferir com mais segurança se todos usam a mesma senha.
 - Convites de acesso mais confiáveis: o convite é reenviado até o outro app responder, e um aviso aparece em 15 segundos se não houver resposta.
 
-### 1.7.6 · Aviso de espectadores
+### 1.7.6 · Aviso de espectadores · Atualização
 
 <sub>22/11/2026</sub>
 
@@ -248,7 +232,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Áudio de voz mais estável: até 100%, cada participante é reproduzido diretamente pelo Discord, e o reforço de volume atua somente acima disso.
 
-### 1.7.5 · Identificação na soundboard
+### 1.7.5 · Identificação na soundboard · Atualização
 
 <sub>20/11/2026</sub>
 
@@ -259,7 +243,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Indicador na lista de voz com o nome do som que cada participante está tocando.
 - Volume da soundboard por pessoa, no menu de contexto do participante, além da opção de silenciar.
 
-### 1.7.4 · Painel da soundboard
+### 1.7.4 · Painel da soundboard · Atualização
 
 <sub>20/11/2026</sub>
 
@@ -274,7 +258,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Ícone do botão da soundboard centralizado.
 - Notas de atualização exibidas corretamente após atualizar, aguardando o carregamento completo do Discord.
 
-### 1.7.3 · Soundboard no painel de voz
+### 1.7.3 · Soundboard no painel de voz · Atualização
 
 <sub>20/11/2026</sub>
 
@@ -289,7 +273,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Biblioteca de sons em grade, com edição de nome, ordem, reforço e exclusão.
 - Acesso à soundboard centralizado no painel de voz, fora da linha Charrete Live.
 
-### 1.7.2 · Notas de atualização revisadas
+### 1.7.2 · Notas de atualização revisadas · Atualização
 
 <sub>20/11/2026</sub>
 
@@ -303,7 +287,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Limite de volume de voz informado corretamente: até 1000%.
 
-### 1.7.1 · Charrete Soundboard
+### 1.7.1 · Charrete Soundboard · Atualização
 
 <sub>20/11/2026</sub>
 
@@ -321,7 +305,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Base atualizada para o Vesktop 1.7.0.
 - Orientação sobre atalhos em jogos executados como administrador.
 
-### 1.6.31 · Amplificação de áudio da live
+### 1.6.31 · Amplificação de áudio da live · Atualização
 
 <sub>19/11/2026</sub>
 
@@ -331,7 +315,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Amplificação por live (2x, 3x e 4x) com limitador, sem alterar o volume padrão.
 
-### 1.6.30 · Nova identidade visual
+### 1.6.30 · Nova identidade visual · Atualização
 
 <sub>18/11/2026</sub>
 
@@ -341,7 +325,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Novo ícone de usuários do Charretecord, exibido ao lado do nome e das tags.
 
-### 1.6.29 · Identificação de usuários
+### 1.6.29 · Identificação de usuários · Atualização
 
 <sub>18/11/2026</sub>
 
@@ -351,7 +335,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Ícone de usuário do Charretecord na lista de voz e de membros, independente da senha de sala. Nenhum endereço IP é compartilhado.
 
-### 1.6.28 · Codificação por hardware
+### 1.6.28 · Codificação por hardware · Atualização
 
 <sub>18/11/2026</sub>
 
@@ -362,7 +346,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Perfis H.264 High e Main, priorizando o codificador da placa de vídeo.
 - Prioridade de processamento elevada para a captura durante a live.
 
-### 1.6.27 · Desempenho em jogos
+### 1.6.27 · Desempenho em jogos · Atualização
 
 <sub>18/11/2026</sub>
 
@@ -376,7 +360,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Taxa de quadros da captura mantida com o aplicativo em segundo plano: 30 FPS estáveis e até cerca de 49 FPS no modo 60.
 
-### 1.6.26 · Controles da visualização expandida
+### 1.6.26 · Controles da visualização expandida · Atualização
 
 <sub>18/11/2026</sub>
 
@@ -386,7 +370,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Controles da grade reposicionados e volume da live expandida restabelecido.
 
-### 1.6.25 · Atalhos unificados
+### 1.6.25 · Atalhos unificados · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -400,7 +384,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Atalho Ctrl + Shift + F9 integrado ao mesmo mecanismo dos demais atalhos.
 
-### 1.6.24 · Visualização expandida
+### 1.6.24 · Visualização expandida · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -411,7 +395,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 - Expansão de lives e câmeras com um clique, com as demais em uma faixa inferior.
 - Notificação de nova versão disponível, com destaque nos botões de atualização.
 
-### 1.6.21 · Controles da live
+### 1.6.21 · Controles da live · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -426,7 +410,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Abrir uma live leva direto à chamada, com aviso sonoro para quem transmite.
 
-### 1.6.20 · Transmissão rápida
+### 1.6.20 · Transmissão rápida · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -440,7 +424,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Ctrl + Shift + F9 transmite instantaneamente o aplicativo em foco, com as últimas configurações.
 
-### 1.6.19 · Atalhos globais
+### 1.6.19 · Atalhos globais · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -450,7 +434,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Atalhos ativos em segundo plano, incluindo ações de pressionar e segurar, com distinção entre Ctrl esquerdo e direito e teclado numérico.
 
-### 1.6.18 · Lives na grade
+### 1.6.18 · Lives na grade · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -460,7 +444,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Lives exibidas na grade da chamada por padrão, com a janela separada disponível como opção.
 
-### 1.6.17 · Modos de visualização
+### 1.6.17 · Modos de visualização · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -470,7 +454,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Escolha entre a grade da chamada e uma janela separada, com controles para fechar e encerrar.
 
-### 1.6.16 · Integração com a chamada
+### 1.6.16 · Integração com a chamada · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -480,7 +464,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Lives e câmeras na grade da chamada, mini player e linha de status Charrete Live no painel de voz.
 
-### 1.6.15 · Painel de voz
+### 1.6.15 · Painel de voz · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -490,7 +474,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Botões de câmera e de transmissão do painel de voz direcionados ao Charrete Live.
 
-### 1.6.14 · Prévia e solicitação de live
+### 1.6.14 · Prévia e solicitação de live · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -500,7 +484,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Prévia ao passar o mouse sobre quem está ao vivo e solicitação de live integrada.
 
-### 1.6.13 · Substituição do Go Live
+### 1.6.13 · Substituição do Go Live · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -510,7 +494,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Charrete Live no lugar do Go Live e da câmera do Discord, com indicador AO VIVO e câmera ponto a ponto.
 
-### 1.6.12 · Login e atalhos de mouse
+### 1.6.12 · Login e atalhos de mouse · Atualização
 
 <sub>17/11/2026</sub>
 
@@ -524,7 +508,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Login sem a solicitação indevida de chave de segurança do Windows.
 
-### 1.6.11 · Prioridade de GPU
+### 1.6.11 · Prioridade de GPU · Atualização
 
 <sub>16/11/2026</sub>
 
@@ -534,7 +518,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Prioridade de GPU elevada durante a live e respeito ao limite de FPS na captura.
 
-### 1.6.10 · Codificação H.264
+### 1.6.10 · Codificação H.264 · Atualização
 
 <sub>16/11/2026</sub>
 
@@ -548,7 +532,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Codificação H.264 pela placa de vídeo como padrão e diagnóstico de envio.
 
-### 1.6.8 · Atalhos do Discord
+### 1.6.8 · Atalhos do Discord · Atualização
 
 <sub>16/11/2026</sub>
 
@@ -558,7 +542,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Integração com a tela de Atalhos do teclado do Discord, incluindo ações do Charrete Live.
 
-### 1.6.7 · Sincronização de salas
+### 1.6.7 · Sincronização de salas · Atualização
 
 <sub>14/11/2026</sub>
 
@@ -568,7 +552,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Tolerância a diferenças de relógio, senha sem espaços acidentais e código de verificação da sala.
 
-### 1.6.5 · Aviso de atualização
+### 1.6.5 · Aviso de atualização · Atualização
 
 <sub>14/11/2026</sub>
 
@@ -578,7 +562,7 @@ Em breve: skins novas conforme o tempo de vida dela. Quanto mais tempo ela viver
 
 - Aviso sonoro ao concluir uma atualização.
 
-### 1.6.4 · Lançamento
+### 1.6.4 · Lançamento · Atualização
 
 <sub>14/11/2026</sub>
 

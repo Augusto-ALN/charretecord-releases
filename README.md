@@ -17,7 +17,7 @@ A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vã
 
 <p align="center"><b>Conheça a Cha-chan</b>, a mascote do Charretecord: um bichinho virtual que mora no app e passeia pela sua área de trabalho. <a href="#15-cha-chan">Saiba mais</a>.</p>
 
-> 📜 **[Novidades do Charretecord](NOVIDADES.md)**: tudo o que ele faz a mais que o Discord, e as notas de cada versão.
+> 📜 **[Novidades do Charretecord](NOVIDADES.md)**: tudo o que ele faz a mais que o Discord, e as notas de cada versão. Dentro do app, o botão de **Novidades** (o ícone de página na barra do topo, ao lado do ⟳) abre as notas na hora.
 
 ## Sumário
 
@@ -311,10 +311,10 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 
 **Ela é um bichinho virtual:**
 
-- Para continuar viva, ela precisa de você no Charretecord, logado, **pelo menos 30 minutos por dia**. O dia em que ela chega não conta. Se um dia ficar abaixo disso, ela se vai, e dá para adotar outra.
+- Para continuar viva, ela precisa de você **numa call de voz** no Charretecord **pelo menos 30 minutos por dia** (só estar online não conta). O dia em que ela chega não conta. Se um dia ficar abaixo disso, ela se vai, e dá para adotar outra.
 - A **barriga**, a **felicidade** e a **energia** caem com o tempo. **Hambúrguer** enche a barriga. **Cerveja** (até 3 por dia), **brincar** (a cada 10 minutos) e **carinho** deixam ela feliz.
 - **Energia e sono:** ela cansa ao longo do dia e recupera dormindo. Dá para pôr para dormir e acordar (acordar cedo demais deixa ela de mau humor). Se a energia acabar, ela dorme sozinha. Dormindo, ela não come nem brinca.
-- **Ofensiva:** quantos dias seguidos você cumpriu os 30 minutos, e o seu recorde. A janela dela também mostra quantos dias faltam para a próxima skin (7, 30, 100 e 365 dias de vida) e um **diário** com o que ela fez.
+- **Ofensiva:** quantos dias seguidos você cumpriu os 30 minutos de call, e o seu recorde. A janela dela também mostra quantos dias faltam para a próxima skin (7, 30, 100 e 365 dias de vida) e um **diário** com o que ela fez.
 - O botão dela na barra do topo ganha um aviso quando ela está com fome, carente ou quando ainda faltam minutos no dia (a partir das 20h).
 
 <img align="right" src="guia/chachan/sentada.png" width="130" alt="Cha-chan sentada na borda de uma janela">
@@ -331,7 +331,7 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 
 **Reação a eventos de tela (experimental):**
 
-- Na janela dela, ligue **Reação a eventos de tela**. Vem desligada.
+- Na janela dela, ligue **Reação a eventos de tela**. Vem desligada. Logo abaixo dá para ajustar o **volume da risada**.
 - Com o **Bloodborne (bbport)** aberto, quando aparece a tela de morte ("YOU DIED" ou "MORREU"), a Cha-chan aparece rindo e apontando para você, com risada. Se estiver guardada, ela aparece só para rir e vai embora. A janela dela conta quantas mortes ela já viu.
 - Jogue em **janela** ou **tela cheia sem bordas**; em tela cheia exclusiva a tela pode não ser lida.
 - A janela do jogo é lida em baixa resolução, na hora, só com o jogo em primeiro plano. Nada é salvo nem enviado. Desligando, o processo que olha a tela fecha na hora.
