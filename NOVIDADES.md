@@ -10,7 +10,7 @@ O que o Charretecord tem de diferente do Discord e o histórico de tudo o que mu
 
 A Charrete-chan, ou só Cha-chan, é a nova cara do Charretecord: de óculos escuros, chifres e sempre na estica. Ela aparece ao lado do nome de quem usa o Charretecord e no botão com o rosto dela na barra do topo, que abre a janela dela.
 
-Ela é um bichinho virtual: precisa de você numa call de voz no Charretecord pelo menos 30 minutos por dia para continuar viva. Hambúrguer enche a barriga; cerveja, carinho e brincadeiras deixam ela feliz; e ela dorme para recuperar a energia. A janela dela mostra a ofensiva de dias seguidos, um diário e quantos dias faltam para as próximas skins.
+Ela é um bichinho virtual: precisa de você numa call de voz no Charretecord pelo menos 30 minutos por dia para continuar viva. Hambúrguer enche a barriga; cerveja, carinho e brincadeiras deixam ela feliz; e ela dorme sozinha para recuperar a energia quando você não está em call. A janela dela mostra a ofensiva de dias seguidos, um diário e quantos dias faltam para as próximas skins.
 
 Solta na área de trabalho, ela anda pela tela, sobe nas suas janelas, senta na borda delas com as pernas para fora, espia por trás, come e bebe com animação e pode ser pega pelo topete e jogada longe.
 
@@ -51,6 +51,25 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 </table>
 
 ## Notas de atualização
+
+### 1.7.20 · Senha forte, Cha-chan descansada e menos risada fora de hora · Hotfix
+
+<sub>01/12/2026</sub>
+
+*Senha da sala fraca trocada na hora, a Cha-chan dorme sozinha quando você não está e a reação à morte no Bloodborne ficou mais precisa.*
+
+#### Segurança
+
+- Senha da sala fraca salva de versões antigas é trocada automaticamente por uma senha forte nova ao abrir o Charretecord.
+
+#### Melhorias
+
+- A Cha-chan dorme sozinha quando você não está em call e ela está guardada, e acorda quando você entra numa call ou solta ela na área de trabalho. O tempo com o Charretecord fechado também conta como sono, e acordada ela cansa um pouco mais devagar.
+
+#### Correções
+
+- Com a senha antiga fraca, a linha Charrete Live ficava em "0/0 · sala" e nada conectava. Agora uma janela explica a troca, mostra a senha nova (com Mostrar e Copiar) e como voltar à sala dos amigos: pedir para alguém compartilhar o acesso na call ou passar a senha nova para eles.
+- Reação a eventos de tela: a Cha-chan não ri mais em áreas como o pântano sem você morrer. A palavra da tela de morte precisa estar no lugar e no tamanho em que o jogo mostra, e parada por quase um segundo.
 
 ### 1.7.19 · Volume da risada e Novidades à mão · Atualização
 

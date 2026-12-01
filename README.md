@@ -313,7 +313,7 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 
 - Para continuar viva, ela precisa de você **numa call de voz** no Charretecord **pelo menos 30 minutos por dia** (só estar online não conta). O dia em que ela chega não conta. Se um dia ficar abaixo disso, ela se vai, e dá para adotar outra.
 - A **barriga**, a **felicidade** e a **energia** caem com o tempo. **Hambúrguer** enche a barriga. **Cerveja** (até 3 por dia), **brincar** (a cada 10 minutos) e **carinho** deixam ela feliz.
-- **Energia e sono:** ela cansa ao longo do dia e recupera dormindo. Dá para pôr para dormir e acordar (acordar cedo demais deixa ela de mau humor). Se a energia acabar, ela dorme sozinha. Dormindo, ela não come nem brinca.
+- **Energia e sono:** ela cansa ao longo do dia e recupera dormindo. Quando você não está em call e ela está guardada, ela dorme sozinha, e acorda quando você entra numa call ou solta ela na área de trabalho. O tempo com o Charretecord fechado também conta como sono. Dá para pôr para dormir e acordar (acordar cedo demais deixa ela de mau humor). Se a energia acabar, ela dorme sozinha. Dormindo, ela não come nem brinca.
 - **Ofensiva:** quantos dias seguidos você cumpriu os 30 minutos de call, e o seu recorde. A janela dela também mostra quantos dias faltam para a próxima skin (7, 30, 100 e 365 dias de vida) e um **diário** com o que ela fez.
 - O botão dela na barra do topo ganha um aviso quando ela está com fome, carente ou quando ainda faltam minutos no dia (a partir das 20h).
 
