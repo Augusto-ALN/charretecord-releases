@@ -13,6 +13,25 @@ A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vã
 - Cada live aceita até 5 espectadores (dá para mudar nas opções).
 - Só quem usa o Charretecord, com a mesma senha da sala, vê as suas lives e a sua câmera.
 
+## Começar a usar em 5 passos
+
+1. **Instale.** Abra o **PowerShell** (menu Iniciar → digite *PowerShell*), cole o comando abaixo e aperte Enter. O Charretecord baixa, instala e abre sozinho, sem o aviso azul do Windows.
+
+   ```powershell
+   irm https://github.com/Augusto-ALN/charretecord-releases/raw/master/instalar.ps1 | iex
+   ```
+
+   Prefere baixar pelo navegador? Veja [Instalar](#1-instalar).
+2. **Entre na sua conta do Discord**, como sempre (na primeira vez aparece uma tela de boas-vindas antes).
+3. **Entre na sala do seu grupo.** Escolha um jeito:
+   - **Alguém do grupo te convida:** entrem no mesmo canal de voz e peça para a pessoa clicar com o botão direito em você → **Compartilhar acesso à sala**. Confiram o código na call e clique em **Aceitar**. Veja [Convidar para as lives](#3-convidar-para-as-lives-sem-passar-a-senha).
+   - **Você recebeu a senha da sala:** Configurações do usuário (engrenagem) → **Plugins** → **CharreteLive** → cole em **Senha da sala** → **Aplicar**.
+   - **Você é o primeiro do grupo:** no mesmo lugar, clique em **Gerar senha forte** → **Aplicar**, e depois convide os amigos pela call. Veja [Configurar a sala](#2-configurar-a-sala).
+4. **Entre num canal de voz com os amigos.** No painel "Voz conectada" aparece a linha **Charrete Live** com a bolinha verde e o mesmo `sala XXXX` em todos os PCs.
+5. **Transmita ou assista.** Use o botão de **compartilhar tela** ou de **câmera** do próprio Discord para transmitir. Para assistir, clique no selo **AO VIVO** ao lado do nome de quem está transmitindo.
+
+Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do topo).
+
 <p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Cha-chan, a mascote do Charretecord, de óculos escuros"></p>
 
 <p align="center"><b>Conheça a Cha-chan</b>, a mascote do Charretecord: um bichinho virtual que mora no app e passeia pela sua área de trabalho. <a href="#16-cha-chan">Saiba mais</a>.</p>
@@ -20,6 +39,8 @@ A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vã
 > 📜 **[Novidades do Charretecord](NOVIDADES.md)**: tudo o que ele faz a mais que o Discord, e as notas de cada versão. Dentro do app, o botão de **Novidades** (o ícone de página na barra do topo, ao lado do ⟳) abre as notas na hora.
 
 ## Sumário
+
+- [Começar a usar em 5 passos](#começar-a-usar-em-5-passos)
 
 1. [Instalar](#1-instalar)
 2. [Configurar a sala](#2-configurar-a-sala)
