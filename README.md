@@ -43,7 +43,15 @@ A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vã
 
 <img align="right" src="guia/chachan/acenando.png" width="110" alt="Cha-chan acenando">
 
-Na [página de versões](https://github.com/Augusto-ALN/charretecord-releases/releases/latest), baixe um destes arquivos:
+**Jeito mais fácil, sem aviso do Windows:** abra o **PowerShell** (menu Iniciar → digite *PowerShell*), cole este comando e aperte Enter:
+
+```powershell
+irm https://github.com/Augusto-ALN/charretecord-releases/raw/master/instalar.ps1 | iex
+```
+
+Ele baixa a última versão daqui, confere se o arquivo é o mesmo publicado e instala. O Charretecord abre sozinho no fim. Baixado assim, o Windows não mostra a tela azul do SmartScreen.
+
+**Ou baixe manualmente** na [página de versões](https://github.com/Augusto-ALN/charretecord-releases/releases/latest) um destes arquivos:
 
 | Arquivo | Para quem | Onde ficam seus dados |
 |---|---|---|
@@ -53,7 +61,7 @@ Na [página de versões](https://github.com/Augusto-ALN/charretecord-releases/re
 Na primeira vez, aparece uma tela de boas-vindas. Clique para continuar e entre na sua conta do Discord como sempre.
 
 > [!WARNING]
-> **Aviso de "arquivo não confiável":** o app não tem assinatura digital paga, então o Windows desconfia dele.
+> **Aviso de "arquivo não confiável" (só baixando pelo navegador):** o app não tem assinatura digital paga, então o Windows desconfia dele. Pelo comando acima isso não acontece.
 > - **Zip:** antes de extrair, clique nele com o botão direito → **Propriedades** → marque **Desbloquear** → **OK**.
 > - **Tela azul do SmartScreen:** clique em **Mais informações** → **Executar assim mesmo**.
 
