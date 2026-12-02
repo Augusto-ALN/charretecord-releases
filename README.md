@@ -15,7 +15,7 @@ A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vã
 
 <p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Cha-chan, a mascote do Charretecord, de óculos escuros"></p>
 
-<p align="center"><b>Conheça a Cha-chan</b>, a mascote do Charretecord: um bichinho virtual que mora no app e passeia pela sua área de trabalho. <a href="#15-cha-chan">Saiba mais</a>.</p>
+<p align="center"><b>Conheça a Cha-chan</b>, a mascote do Charretecord: um bichinho virtual que mora no app e passeia pela sua área de trabalho. <a href="#16-cha-chan">Saiba mais</a>.</p>
 
 > 📜 **[Novidades do Charretecord](NOVIDADES.md)**: tudo o que ele faz a mais que o Discord, e as notas de cada versão. Dentro do app, o botão de **Novidades** (o ícone de página na barra do topo, ao lado do ⟳) abre as notas na hora.
 
@@ -23,19 +23,20 @@ A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vã
 
 1. [Instalar](#1-instalar)
 2. [Configurar a sala](#2-configurar-a-sala)
-3. [A linha Charrete Live](#3-a-linha-charrete-live)
-4. [Transmitir](#4-transmitir)
-5. [Durante a live](#5-durante-a-live)
-6. [Assistir](#6-assistir)
-7. [Câmera](#7-câmera)
-8. [Pedir live](#8-pedir-live)
-9. [Soundboard](#9-soundboard)
-10. [Atalhos do teclado e do mouse](#10-atalhos-do-teclado-e-do-mouse)
-11. [Volume de voz dos amigos](#11-volume-de-voz-dos-amigos)
-12. [Atualizações](#12-atualizações)
-13. [Problemas comuns](#13-problemas-comuns)
-14. [Todas as opções](#14-todas-as-opções)
-15. [Cha-chan](#15-cha-chan)
+3. [Convidar para as lives (sem passar a senha)](#3-convidar-para-as-lives-sem-passar-a-senha)
+4. [A linha Charrete Live](#4-a-linha-charrete-live)
+5. [Transmitir](#5-transmitir)
+6. [Durante a live](#6-durante-a-live)
+7. [Assistir](#7-assistir)
+8. [Câmera](#8-câmera)
+9. [Pedir live](#9-pedir-live)
+10. [Soundboard](#10-soundboard)
+11. [Atalhos do teclado e do mouse](#11-atalhos-do-teclado-e-do-mouse)
+12. [Volume de voz dos amigos](#12-volume-de-voz-dos-amigos)
+13. [Atualizações](#13-atualizações)
+14. [Problemas comuns](#14-problemas-comuns)
+15. [Todas as opções](#15-todas-as-opções)
+16. [Cha-chan](#16-cha-chan)
 
 ---
 
@@ -77,24 +78,42 @@ Todo mundo que vai transmitir e assistir junto precisa usar a mesma **senha da s
    - **Sempre**: todos com a mesma senha se veem, em qualquer canal ou até fora de chamada.
 
 > [!TIP]
-> **Sem passar a senha:** com alguém no mesmo canal de voz, clique com o botão direito na pessoa → **Compartilhar acesso à sala**. Aparece um código nas duas telas (por exemplo `A68-556`): confiram na call e, se for igual, você clica em **O código confere, enviar** e a pessoa em **Aceitar**. Ela entra na sua sala e vocês veem as lives um do outro, mas ela não vê a senha. Se o código for diferente, cancele. Antes de enviar, você escolhe se a pessoa **também pode compartilhar** o acesso com outras (só quem tem a senha dá essa permissão; sem ela, a pessoa não repassa). Se a janela disser que o app dela não respondeu, ela precisa estar com o Charretecord aberto e atualizado. Para tirar alguém, troque a senha (quem recebeu por compartilhamento perde o acesso). Quem recebeu pode sair em Configurações → Plugins → CharreteLive → **Sair desta sala**.
+> Para chamar alguém para as suas lives **sem passar a senha**, veja [Convidar para as lives](#3-convidar-para-as-lives-sem-passar-a-senha).
 
 > Copie e cole a senha em vez de digitar. Para conferir se todo mundo está com a mesma senha, compare o **código da sala** que aparece na linha Charrete Live (por exemplo, `sala 5B9B-21C4`): ele é igual em todos os PCs que usam a mesma senha.
 
-## 3. A linha Charrete Live
+**Senha fraca de versões antigas:** se a senha salva for fraca, o Charretecord troca por uma senha forte nova ao abrir e mostra uma janela com a senha nova (com **Mostrar** e **Copiar**). Para voltar à sala dos amigos, passe a senha nova para eles ou peça para alguém [convidar você](#3-convidar-para-as-lives-sem-passar-a-senha).
+
+## 3. Convidar para as lives (sem passar a senha)
+
+<img align="right" src="guia/chachan/cerveja.png" width="110" alt="Cha-chan brindando com uma cerveja">
+
+Quer chamar alguém da call para ver as suas lives (e você as dela) sem mandar a senha da sala? Use o convite:
+
+1. Com a pessoa **no mesmo canal de voz**, clique com o botão direito nela → **Compartilhar acesso à sala**. A opção só aparece para quem usa o Charretecord.
+2. Antes de enviar, escolha se ela **também pode convidar outras pessoas**. Só quem tem a senha dá essa permissão; sem ela, a pessoa não repassa o convite.
+3. Aparece um **código** nas duas telas (por exemplo `A68-556`). Confiram na call: se for igual, clique em **O código confere, enviar**. Se for diferente, cancele.
+4. A pessoa vê o mesmo código e clica em **Aceitar**. Pronto: ela entra na sua sala e vocês veem as lives e câmeras um do outro, sem ela ver a senha.
+
+- O convite vale **60 segundos** e só chega de quem está no seu canal de voz. Convites de outras pessoas são recusados sem aparecer.
+- O convite segue **cifrado** até a pessoa: quem observa os servidores de conexão não vê quem convidou quem, e a senha nunca sai do seu PC.
+- Se a janela disser que o app dela não respondeu, ela precisa estar com o Charretecord aberto e atualizado (os dois na **1.7.24 ou mais nova**).
+- **Para tirar alguém**, troque a senha: quem entrou por convite perde o acesso. Quem recebeu um convite pode sair em Configurações → Plugins → CharreteLive → **Sair desta sala**.
+
+## 4. A linha Charrete Live
 
 Quando você entra num canal de voz, aparece a linha **Charrete Live** no painel "Voz conectada", logo acima dos botões de câmera e de transmitir:
 
 <img src="guia/painel.png" width="340" alt="Painel Voz conectada com a linha Charrete Live acima dos botões de câmera, transmitir, atividades e soundboard">
 
-- **Bolinha verde**: pronto para transmitir e assistir. **Vermelha**: sem conexão com os servidores de encontro (veja [Problemas comuns](#13-problemas-comuns)).
+- **Bolinha verde**: pronto para transmitir e assistir. **Vermelha**: sem conexão com os servidores de encontro (veja [Problemas comuns](#14-problemas-comuns)).
 - **`3/3`**: quantos servidores de encontro estão conectados.
 - **`sala XXXX`**: o código da sua senha.
 - **⟳**: abre a janela de atualizações.
 - Passe o mouse em cima de "Charrete Live" para ver o estado de cada servidor e, durante a sua live, a qualidade com que ela está saindo.
 - Avisos (relógio do PC errado, processador ou internet limitando a live) aparecem logo abaixo da linha, só quando há algum problema.
 
-## 4. Transmitir
+## 5. Transmitir
 
 <img align="right" src="guia/chachan/apontando.png" width="110" alt="Cha-chan apontando">
 
@@ -113,12 +132,12 @@ Qualquer outro caminho do Discord que iniciaria uma transmissão (o botão de tr
 ### Jogos detectados
 
 - Quando você abre um jogo durante a chamada, aparece a notificação "Transmitir jogo?".
-- O atalho **Ctrl + Shift + F9** inicia ou para a live de qualquer lugar, até de dentro do jogo. Ele não pergunta nada: transmite o **aplicativo em foco** (a janela em que você está), com a resolução, o FPS e o áudio que você escolheu da última vez no seletor. Se o foco estiver no próprio Charretecord, ele transmite a tela onde está o mouse. Veja também [Atalhos](#10-atalhos-do-teclado-e-do-mouse).
+- O atalho **Ctrl + Shift + F9** inicia ou para a live de qualquer lugar, até de dentro do jogo. Ele não pergunta nada: transmite o **aplicativo em foco** (a janela em que você está), com a resolução, o FPS e o áudio que você escolheu da última vez no seletor. Se o foco estiver no próprio Charretecord, ele transmite a tela onde está o mouse. Veja também [Atalhos](#11-atalhos-do-teclado-e-do-mouse).
 
 > [!TIP]
 > Nos jogos, prefira o modo **tela cheia sem bordas** (borderless). Na tela cheia exclusiva, dar Alt+Tab pode deixar a live preta.
 
-## 5. Durante a live
+## 6. Durante a live
 
 - Quando a live abre, toca o berro de bode, o mesmo que os outros da chamada ouvem.
 - A linha **Charrete Live** (acima dos botões de voz) mostra **AO VIVO**, o que você está transmitindo, quantos estão assistindo e o botão vermelho **Encerrar**. O mini player também tem **⏹ Encerrar sua live**.
@@ -127,15 +146,16 @@ Qualquer outro caminho do Discord que iniciaria uma transmissão (o botão de tr
   - **⏹** encerra a live;
   - **🔄** troca a fonte;
   - **✕** só esconde a prévia (a live continua). Para ver de novo, clique no **AO VIVO** ao lado do seu nome na lista de voz.
+  - A prévia da sua própria live de tela roda a 15 FPS, para poupar a placa de vídeo. Quem assiste recebe na qualidade que você escolheu.
 - O atalho Ctrl + Shift + F9 também encerra.
 
-## 6. Assistir
+## 7. Assistir
 
 <img align="right" src="guia/chachan/coracao.png" width="110" alt="Cha-chan com um coração">
 
 Quem está transmitindo aparece com o selo **AO VIVO** ao lado do nome, na lista do canal de voz. Enquanto você transmite, quem está assistindo a **sua** live aparece com um **olhinho**.
 
-Quem usa o Charretecord aparece com o **ícone do Charretecord** (a cabra de óculos) à direita do nome e das tags, logo antes do **AO VIVO**, na chamada e na lista de membros, mesmo usando outra senha de sala. Só quem tem o Charretecord vê esse ícone. Para isso, cada app anuncia apenas um código embaralhado do ID da conta do Discord: nenhum IP ou outro dado vai junto. Os IPs continuam indo só para quem tem a mesma senha de sala, e só na hora de assistir uma live.
+Quem usa o Charretecord aparece com o **ícone do Charretecord** (a cabra de óculos) à direita do nome e das tags, logo antes do **AO VIVO**, na chamada e na lista de membros, mesmo usando outra senha de sala. Só quem tem o Charretecord vê esse ícone, e todos precisam estar na **1.7.24 ou mais nova** para se verem. Para isso, cada app anuncia só um código curto que é compartilhado por cerca de mil contas do Discord: o aviso diz que alguém daquele grupo usa o Charretecord, nunca quem. Nenhum IP ou outro dado vai junto. Os IPs continuam indo só para quem tem a mesma senha de sala, e só na hora de assistir uma live.
 
 ### Prévia ao passar o mouse
 
@@ -188,7 +208,7 @@ Passe o mouse em cima de uma live para ver os controles e as estatísticas da co
 | ✕ | Para de assistir essa live. Ela some da tela até você abrir de novo pelo AO VIVO. |
 | ⏹ e 🔄 | Só na sua live: encerra, ou troca o que você está transmitindo. |
 
-## 7. Câmera
+## 8. Câmera
 
 O botão de **câmera** do Discord (no painel "Voz conectada" ou na barra da chamada) liga a câmera pelo Charrete Live, direto de PC para PC, em 720p.
 
@@ -197,13 +217,13 @@ O botão de **câmera** do Discord (no painel "Voz conectada" ou na barra da cha
 - Dá para transmitir a tela e ficar com a câmera ligada ao mesmo tempo.
 - Quem usa o Discord normal (sem Charretecord) não vê a sua câmera.
 
-## 8. Pedir live
+## 9. Pedir live
 
 Passe o mouse em alguém da chamada que não está transmitindo e use o botão de **pedir transmissão** do cartão. O pedido vai pelo Charrete Live: a pessoa recebe a notificação "Fulano pediu para você abrir uma live", e clicar nela abre o seletor de transmissão.
 
 Para quem não usa o Charretecord, o botão continua mandando o pedido normal do Discord.
 
-## 9. Soundboard
+## 10. Soundboard
 
 <img align="right" src="guia/chachan/musica.png" width="110" alt="Cha-chan ouvindo música">
 
@@ -223,7 +243,7 @@ Toque os seus próprios sons para quem está na chamada com você. Na chamada, c
 - Para **baixar ou silenciar a soundboard de uma pessoa**, clique nela com o botão direito → **Volume da soundboard** ou **Silenciar a soundboard**.
 - Para **nunca ouvir soundboards**, desligue **Ouvir a soundboard dos outros** nas mesmas opções.
 
-## 10. Atalhos do teclado e do mouse
+## 11. Atalhos do teclado e do mouse
 
 Em Configurações → **Atalhos do teclado** (a tela do próprio Discord), dá para criar atalhos para qualquer ação, inclusive estas do Charrete Live:
 
@@ -238,7 +258,7 @@ Os atalhos funcionam **em qualquer janela**, até com um jogo em tela cheia aber
 - **Jogos que rodam como administrador** (por exemplo Where Winds Meet): o Windows não entrega o teclado a programas comuns enquanto um desses jogos está em foco. Para os atalhos funcionarem dentro deles, talvez você precise abrir o Charretecord como administrador: clique com o botão direito no atalho do Charretecord → **Executar como administrador**. Quando o Charretecord vê um jogo assim, mostra um aviso.
 - O atalho próprio do plugin (**Ctrl + Shift + F9**) continua valendo e pode ser mudado ou desligado nas opções.
 
-## 11. Volume de voz dos amigos
+## 12. Volume de voz dos amigos
 
 <img align="right" src="guia/chachan/carinho.png" width="110" alt="Cha-chan animada">
 
@@ -246,7 +266,16 @@ O Charretecord vem com o volume de voz liberado até **1000%** (no Discord, o m�
 
 Para mudar esse limite, vá em Configurações → Charretecord → Plugins → **VolumeBooster**.
 
-## 12. Atualizações
+**Áudio de alguém sumiu?** O Charretecord tenta recuperar sozinho em poucos segundos. Se não voltar, clique com o botão direito na pessoa → **Reiniciar o áudio desta pessoa**: o áudio dela é recriado na hora, sem sair da chamada.
+
+### Leve e estável
+
+- Durante as chamadas, o Windows não coloca o Charretecord em modo eficiência, para a sua voz não cortar com um jogo na frente. No fim da chamada ou da live, os ajustes de energia voltam como estavam.
+- A soma do que as suas lives mandam fica em até 10 Mbps (ajustável em **Upload máximo das lives**), para sobrar internet para a sua voz.
+- A detecção de jogos só roda durante as chamadas.
+- Depois de 30 segundos com a janela **minimizada ou na bandeja** (fora de call), o Charretecord devolve ao Windows a memória que não está usando. Ao reabrir, o que for preciso volta sozinho. Em call nada muda.
+
+## 13. Atualizações
 
 <img align="right" src="guia/chachan/comemorando.png" width="110" alt="Cha-chan comemorando">
 
@@ -264,7 +293,7 @@ Depois de atualizar, abre a janela de **Novidades**: na primeira vez ela mostra 
 > [!IMPORTANT]
 > As primeiras versões não tinham o botão ⟳. Se o seu painel do Charrete Live mostra "sinalização" no lugar de "sala XXXX", baixe e instale a versão mais recente pela [página de versões](https://github.com/Augusto-ALN/charretecord-releases/releases/latest). Depois disso, as atualizações chegam sozinhas.
 
-## 13. Problemas comuns
+## 14. Problemas comuns
 
 <img align="right" src="guia/chachan/brava.png" width="110" alt="Cha-chan brava">
 
@@ -273,15 +302,16 @@ Depois de atualizar, abre a janela de **Novidades**: na primeira vez ela mostra 
 | Bolinha vermelha, "0/3" | A rede bloqueia a conexão que os PCs usam para se encontrar. É comum em redes de empresa ou faculdade e com antivírus rígido. | Teste em outra rede (por exemplo, com a internet do celular). Se funcionar, o problema é a rede. |
 | Não vejo a live de ninguém | Senha da sala diferente, versões diferentes do Charretecord (todos precisam estar na 1.7.7 ou mais nova), ou vocês estão em canais de voz diferentes. | Compare o código `sala XXXX` na linha Charrete Live. Se for diferente, cole a senha de novo. Entrem no mesmo canal, ou usem o modo "Sempre". |
 | Aviso "O relógio deste PC está X min adiantado/atrasado" | A data ou a hora do Windows está errada. | Nas configurações do Windows, vá em Hora e idioma e ligue **Definir horário automaticamente**. |
-| A live de um amigo fica sempre em "conectando" e ele não tem o botão ⟳ | Ele está numa versão antiga, que não conversa com as novas. | Ele precisa baixar e instalar a versão mais recente uma vez. Veja [Atualizações](#12-atualizações). |
+| A live de um amigo fica sempre em "conectando" e ele não tem o botão ⟳ | Ele está numa versão antiga, que não conversa com as novas. | Ele precisa baixar e instalar a versão mais recente uma vez. Veja [Atualizações](#13-atualizações). |
 | A live aparece, mas fica em "conectando" | A rede de um dos dois não permite conexão direta. Acontece com alguns tipos de CGNAT, 4G/5G ou firewall. Deixar o IPv6 ligado no Windows costuma resolver. | Se não resolver, é preciso configurar um servidor TURN nas opções do plugin. Peça para quem cuida do Charretecord. |
 | Live preta ou parada no jogo | Jogo em tela cheia exclusiva. | Use o modo "tela cheia sem bordas" no jogo. |
 | Imagem travando em cenas pesadas do jogo | O jogo está usando a placa de vídeo inteira. | Durante a live, o Charretecord pede prioridade de tempo real na placa de vídeo (na NVIDIA, alta) e impede o Windows de pôr o app em modo eficiência quando o jogo cobre a janela. Quando falta força, a live prefere perder um pouco de nitidez a perder quadros. Em jogos que pesam muito no processador, uma live a **60 FPS** pode não ter folga: teste a live a **30 FPS** no seletor. Também ajuda desligar gravadores em segundo plano (Instant Replay da NVIDIA, gravação do Xbox Game Bar) e usar o jogo em **tela cheia sem bordas**. |
 | Imagem borrada | O upload de quem transmite está no limite, porque cada espectador recebe uma cópia da live. | Baixe para 720p ou 30 fps no seletor. Passe o mouse na linha Charrete Live para ver o que está limitando. |
+| Não vejo o ícone do Charretecord em alguém, ou o convite não chega | Um dos dois está numa versão anterior à 1.7.24. | Atualizem os dois pelo ⟳. |
 | Ninguém ouve o som do jogo | A live foi iniciada com "Sem áudio". | Use a setinha do botão de transmitir para trocar a fonte e ligue o áudio ("Som deste app" numa janela, "Som do PC (sem o Discord)" na tela inteira). |
-| Atalho não funciona dentro do jogo | Versão anterior à 1.6.19, ou o jogo roda como administrador. | Atualize pelo ⟳. Se o jogo roda como administrador (como o Where Winds Meet), abra o Charretecord como administrador: botão direito no atalho dele → **Executar como administrador** (veja [Atalhos](#10-atalhos-do-teclado-e-do-mouse)). |
+| Atalho não funciona dentro do jogo | Versão anterior à 1.6.19, ou o jogo roda como administrador. | Atualize pelo ⟳. Se o jogo roda como administrador (como o Where Winds Meet), abra o Charretecord como administrador: botão direito no atalho dele → **Executar como administrador** (veja [Atalhos](#11-atalhos-do-teclado-e-do-mouse)). |
 
-## 14. Todas as opções
+## 15. Todas as opções
 
 Ficam em Configurações → Charretecord → Plugins → **CharreteLive**:
 
@@ -311,7 +341,7 @@ Ficam em Configurações → Charretecord → Plugins → **CharreteLive**:
 
 <sub>As imagens deste guia foram feitas com contas e vídeos de exemplo. Client mods violam os Termos de Serviço do Discord: use por sua conta e risco.</sub>
 
-## 15. Cha-chan
+## 16. Cha-chan
 
 <img align="right" src="guia/chachan/hamburguer.png" width="120" alt="Cha-chan comendo um hambúrguer">
 
@@ -332,7 +362,8 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 - Na janela dela, clique em **Soltar na área de trabalho**. Ela passeia pela tela, sobe em cima das janelas abertas e vai junto quando você arrasta a janela em que ela está (se você abaixar a janela, ela cai até ela).
 - Em cima de uma janela, ela às vezes **senta na borda** com as pernas para fora, **espia por trás** dela ou **deita na borda** para cochilar. Ela também come e bebe com animação quando você dá hambúrguer ou cerveja.
 - **Clique** nela para fazer carinho. **Arraste** para levar para outro lugar (ou jogar longe): ela fica pendurada pelo topete. **Botão direito** para dar hambúrguer, cerveja, brincar, pôr para dormir ou guardar. **Dois cliques** abrem a janela dela.
-- **Interações com o PC** (botão na janela dela, ligado por padrão): ela corre atrás do seu **mouse**, pula nele e fica pendurada balançando (chacoalhe o mouse para ela soltar), pula em janelas da metade de baixo da tela para **relaxar** sentada na borda e de vez em quando traz um **bilhete**, puxando da beirada da tela uma janela do bloco de notas com um desenho em texto. Também dá para pedir um bilhete pelo botão direito nela. Com um jogo em tela cheia na frente, ela não faz nada disso.
+- **Interações com o PC** (botão na janela dela, ligado por padrão): com o **Bloodborne (bbport)** aberto, mesmo minimizado, ela corre atrás do seu **mouse**, pula nele e fica pendurada balançando (chacoalhe o mouse para ela soltar), pula em janelas da metade de baixo da tela para **relaxar** sentada na borda e de vez em quando traz um **bilhete**, puxando da beirada da tela uma janela do bloco de notas com um desenho em texto. Também dá para pedir um bilhete pelo botão direito nela. Com o jogo fechado, ou com um jogo em tela cheia na frente, ela não faz nada disso; fechando o jogo, ela solta o que estiver segurando.
+- Parada, ela gasta muito pouco do PC (cerca de 2% de um núcleo).
 - Ela fica na frente de tudo, até de jogos e vídeos em tela cheia (modo janela sem bordas). Para tirar da tela, use **Guardar a Cha-chan**.
 - As partes transparentes em volta dela não atrapalham: o clique passa para a janela de baixo.
 
@@ -346,5 +377,7 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 - A janela do jogo é lida em baixa resolução, na hora, só com o jogo em primeiro plano. Nada é salvo nem enviado. Desligando, o processo que olha a tela fecha na hora.
 
 <img align="right" src="guia/chachan/pendurada.png" width="100" alt="Cha-chan pendurada pelo topete">
+
+**Segredinho:** a Cha-chan tem um segredinho... ela gosta muito de carinho 💜
 
 **Em breve:** skins novas para a Cha-chan, liberadas conforme o tempo de vida dela.
