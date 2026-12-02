@@ -14,7 +14,7 @@ Ela é um bichinho virtual: precisa de você numa call de voz no Charretecord pe
 
 Solta na área de trabalho, ela anda pela tela, sobe nas suas janelas, senta na borda delas com as pernas para fora, espia por trás, come e bebe com animação e pode ser pega pelo topete e jogada longe.
 
-Com as interações com o PC ligadas, ela também tenta pegar o seu mouse, pula nas janelas para relaxar e traz bilhetes puxando uma janela do bloco de notas de fora da tela.
+Com as interações com o PC ligadas e o Bloodborne (bbport) aberto, ela também tenta pegar o seu mouse, pula nas janelas para relaxar e traz bilhetes puxando uma janela do bloco de notas de fora da tela.
 
 Experimental: com a reação a eventos de tela ligada, ela percebe quando você morre no Bloodborne (bbport) e ri da sua cara.
 
@@ -53,6 +53,16 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 </table>
 
 ## Notas de atualização
+
+### 1.7.23 · Cha-chan brinca com o PC junto com o Bloodborne · Hotfix
+
+<sub>02/12/2026</sub>
+
+*As interações da Cha-chan com o PC agora acontecem enquanto o Bloodborne (bbport) está aberto.*
+
+#### Melhorias
+
+- Interações com o PC: a Cha-chan pega o mouse, pula nas janelas e traz bilhetes enquanto o Bloodborne (bbport) estiver aberto, mesmo com o jogo minimizado. Ao fechar o jogo, ela solta o que estiver segurando.
 
 ### 1.7.22 · Mais leve e um segredinho · Atualização
 
