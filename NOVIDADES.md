@@ -54,6 +54,21 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.24 · Mais privacidade para quem usa o Charretecord · Hotfix
+
+<sub>02/12/2026</sub>
+
+*O aviso de quem usa o Charretecord e os convites de compartilhar acesso não identificam mais a sua conta para quem observa os servidores de conexão.*
+
+#### Segurança
+
+- O aviso que faz o ícone do Charretecord aparecer ao lado do seu nome não identifica mais a sua conta: ele só diz que alguém de um grupo de cerca de mil contas usa o Charretecord. O ícone continua aparecendo para os outros usuários do Charretecord.
+- Convites de compartilhar acesso agora seguem cifrados para a pessoa convidada, sem mostrar quem convidou para quem observa os servidores de conexão.
+
+#### Melhorias
+
+- Para ver o ícone uns dos outros e trocar convites, todos precisam estar na versão 1.7.24 ou mais nova. Lives e sala funcionam como antes.
+
 ### 1.7.23 · Cha-chan brinca com o PC junto com o Bloodborne · Hotfix
 
 <sub>02/12/2026</sub>
