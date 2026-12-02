@@ -14,6 +14,8 @@ Ela é um bichinho virtual: precisa de você numa call de voz no Charretecord pe
 
 Solta na área de trabalho, ela anda pela tela, sobe nas suas janelas, senta na borda delas com as pernas para fora, espia por trás, come e bebe com animação e pode ser pega pelo topete e jogada longe.
 
+Com as interações com o PC ligadas, ela também tenta pegar o seu mouse, pula nas janelas para relaxar e traz bilhetes puxando uma janela do bloco de notas de fora da tela.
+
 Experimental: com a reação a eventos de tela ligada, ela percebe quando você morre no Bloodborne (bbport) e ri da sua cara.
 
 ## A mais que o Discord
@@ -51,6 +53,28 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 </table>
 
 ## Notas de atualização
+
+### 1.7.21 · Cha-chan mexendo no seu PC · Atualização
+
+<sub>01/12/2026</sub>
+
+*A Cha-chan tenta pegar o seu mouse, pula nas janelas para relaxar e traz bilhetes puxando uma janela do bloco de notas, tudo com um botão para ligar ou desligar.*
+
+#### Novidades
+
+- Interações com o PC, com um botão na janela dela para ligar ou desligar. Solta na área de trabalho, ela corre atrás do seu mouse, pula nele e fica pendurada balançando (chacoalhe o mouse para ela soltar). Nada disso acontece com um jogo em tela cheia na frente.
+- Bilhetes: de vez em quando ela vai até a beirada da tela e puxa de lá uma janela do bloco de notas com um desenho em texto. Também dá para pedir pelo botão direito nela, em "Trazer um bilhete".
+- Ela pula em janelas da metade de baixo da tela para relaxar sentada na borda delas.
+
+#### Melhorias
+
+- Sentada na borda de uma janela, ela fica parada balançando de leve e de vez em quando ajeita os óculos, em vez de trocar de pose sem parar.
+
+#### Correções
+
+- Quando você abaixa a janela em que ela está, ela cai até a janela em vez de aparecer de repente no lugar novo.
+- A Cha-chan não fica mais presa no canto da tela virando de um lado para o outro.
+- Espiando por trás de uma janela, não aparecem mais pedaços de chifre embaixo da borda.
 
 ### 1.7.20 · Senha forte, Cha-chan descansada e menos risada fora de hora · Hotfix
 

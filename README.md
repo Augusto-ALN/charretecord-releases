@@ -321,9 +321,10 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 
 **Na área de trabalho:**
 
-- Na janela dela, clique em **Soltar na área de trabalho**. Ela passeia pela tela, sobe em cima das janelas abertas e vai junto quando você arrasta a janela em que ela está.
+- Na janela dela, clique em **Soltar na área de trabalho**. Ela passeia pela tela, sobe em cima das janelas abertas e vai junto quando você arrasta a janela em que ela está (se você abaixar a janela, ela cai até ela).
 - Em cima de uma janela, ela às vezes **senta na borda** com as pernas para fora, **espia por trás** dela ou **deita na borda** para cochilar. Ela também come e bebe com animação quando você dá hambúrguer ou cerveja.
 - **Clique** nela para fazer carinho. **Arraste** para levar para outro lugar (ou jogar longe): ela fica pendurada pelo topete. **Botão direito** para dar hambúrguer, cerveja, brincar, pôr para dormir ou guardar. **Dois cliques** abrem a janela dela.
+- **Interações com o PC** (botão na janela dela, ligado por padrão): ela corre atrás do seu **mouse**, pula nele e fica pendurada balançando (chacoalhe o mouse para ela soltar), pula em janelas da metade de baixo da tela para **relaxar** sentada na borda e de vez em quando traz um **bilhete**, puxando da beirada da tela uma janela do bloco de notas com um desenho em texto. Também dá para pedir um bilhete pelo botão direito nela. Com um jogo em tela cheia na frente, ela não faz nada disso.
 - Ela fica na frente de tudo, até de jogos e vídeos em tela cheia (modo janela sem bordas). Para tirar da tela, use **Guardar a Cha-chan**.
 - As partes transparentes em volta dela não atrapalham: o clique passa para a janela de baixo.
 
