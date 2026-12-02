@@ -54,6 +54,22 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.22 · Mais leve e um segredinho · Atualização
+
+<sub>02/12/2026</sub>
+
+*O Charretecord devolve memória ao Windows quando fica minimizado, a Cha-chan na área de trabalho pesa bem menos e ela ganhou um segredinho.*
+
+#### Novidades
+
+- Cha-chan agora tem um segredinho, ela gosta muito de carinho 💜
+
+#### Melhorias
+
+- Mais leve: depois de 30 segundos com a janela minimizada ou na bandeja (fora de call), o Charretecord devolve ao Windows a memória que não está usando. Ao reabrir, o que for preciso volta sozinho. Em call nada muda, para a voz e a live não engasgarem.
+- A Cha-chan solta na área de trabalho gasta bem menos CPU e placa de vídeo quando está parada (de cerca de 12% para 2% de um núcleo), e o acompanhamento das janelas roda mais devagar enquanto ela está no chão.
+- A prévia da sua própria live de tela roda a 15 FPS (quem assiste continua recebendo na qualidade escolhida), para não mandar 60 quadros por segundo à placa de vídeo só para a miniatura.
+
 ### 1.7.21 · Cha-chan mexendo no seu PC · Atualização
 
 <sub>01/12/2026</sub>
