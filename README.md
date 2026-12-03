@@ -8,7 +8,7 @@
 
 A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vão direto de PC para PC, sem passar pelos servidores dele. Os botões de transmitir e de câmera do próprio Discord já usam o Charrete Live, então você usa tudo do jeito de sempre.
 
-- Precisa do Windows 10 22H2 ou mais novo.
+- Precisa do Windows 10 22H2 ou mais novo. Também tem uma [versão para Linux](#linux), que ainda não foi testada num Linux de verdade.
 - É um programa separado: não mexe no Discord instalado, e os dois podem ficar abertos ao mesmo tempo.
 - Cada live aceita até 5 espectadores (dá para mudar nas opções).
 - Só quem usa o Charretecord, com a mesma senha da sala, vê as suas lives e a sua câmera.
@@ -41,6 +41,7 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 ## Sumário
 
 - [Começar a usar em 5 passos](#começar-a-usar-em-5-passos)
+- [Linux](#linux)
 
 1. [Instalar](#1-instalar)
 2. [Configurar a sala](#2-configurar-a-sala)
@@ -81,6 +82,8 @@ Ele baixa a última versão daqui, confere se o arquivo é o mesmo publicado e i
 | `Charretecord-Portatil-x.y.z.zip` | Quem prefere não instalar nada. Extraia numa pasta e abra `charretecord.exe`. | Na pasta `Data`, ao lado do `charretecord.exe`. |
 
 Na primeira vez, aparece uma tela de boas-vindas. Clique para continuar e entre na sua conta do Discord como sempre.
+
+No Linux, veja [Linux](#linux).
 
 > [!WARNING]
 > **Aviso de "arquivo não confiável" (só baixando pelo navegador):** o app não tem assinatura digital paga, então o Windows desconfia dele. Pelo comando acima isso não acontece.
@@ -402,3 +405,29 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 **Segredinho:** a Cha-chan tem um segredinho... ela gosta muito de carinho 💜
 
 **Em breve:** skins novas para a Cha-chan, liberadas conforme o tempo de vida dela.
+
+---
+
+## Linux
+
+> [!WARNING]
+> **A versão para Linux ainda não foi testada num Linux de verdade** (Ubuntu, Arch ou outra distro). Ela só foi aberta num ambiente de teste (WSL, o Linux dentro do Windows). Pode ter problemas que não aparecem no Windows, ou nem abrir. Se testar, conte o que aconteceu numa [issue](https://github.com/Augusto-ALN/charretecord-releases/issues), com a distro e a versão.
+
+Para PCs de 64 bits (x64). Na [página de versões](https://github.com/Augusto-ALN/charretecord-releases/releases/latest), baixe um destes arquivos:
+
+| Arquivo | Para quem | Como instalar |
+|---|---|---|
+| `Charretecord-Linux-x.y.z.AppImage` | Qualquer distro, sem instalar. | `chmod +x Charretecord-Linux-*.AppImage` e abra. Se reclamar do FUSE: `sudo apt install libfuse2t64` (Ubuntu 24.04 ou mais novo). |
+| `Charretecord-Linux-x.y.z.deb` | Ubuntu, Debian, Mint, Pop!_OS. | `sudo apt install ./Charretecord-Linux-*.deb` |
+| `Charretecord-Linux-x.y.z.pacman` | Arch, EndeavourOS, Manjaro. | `sudo pacman -U Charretecord-Linux-*.pacman` |
+
+As atualizações chegam pelo app, como no Windows, conferidas pela mesma assinatura. O AppImage é trocado no lugar; no .deb e no .pacman o sistema pede a sua senha para instalar.
+
+**O que muda em relação ao Windows:**
+
+- **Wayland:** o app abre pelo XWayland, porque no Wayland uma janela não pode escolher a própria posição nem ver as outras. É isso que deixa a Cha-chan andar pela tela e os jogos serem detectados, mas ela só enxerga janelas do X11/XWayland. A maioria dos jogos (Steam/Proton, Wine) roda assim. Para abrir no Wayland mesmo: `CHARRETECORD_WAYLAND=1`.
+- **Live no Wayland:** a tela ou janela é escolhida no seletor do próprio sistema, a cada live.
+- **Som da live:** vem pelo PipeWire (o padrão no Ubuntu 22.10 ou mais novo e no Arch), sem o som do próprio Charretecord. Transmitindo uma janela, vai só o som daquele app, se ele estiver tocando algo.
+- **Atalhos do teclado e do mouse:** funcionam nos jogos e nas janelas do X11. Para valerem em qualquer janela do Wayland e com os botões laterais do mouse, adicione seu usuário ao grupo `input` (`sudo usermod -aG input $USER`), saia da conta e entre de novo. Esse grupo deixa programas lerem o teclado, então só faça isso se confiar nos programas que você roda.
+- **Cha-chan rindo da sua morte no Bloodborne:** experimental, só com o jogo numa janela do X11/XWayland.
+- **Só no Windows:** prioridade da placa de vídeo durante a live e devolução de memória com o app minimizado.

@@ -54,6 +54,21 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.25 · Versão para Linux (ainda não testada) · Atualização
+
+<sub>02/12/2026</sub>
+
+*O Charretecord agora tem versão para Linux de 64 bits. Ela ainda não foi testada num Linux de verdade, só num ambiente de teste (WSL, o Linux dentro do Windows).*
+
+#### Novidades
+
+- Versão para Linux: AppImage para qualquer distro, .deb para Ubuntu e Debian e .pacman para Arch. Ainda não foi testada num Linux de verdade, então pode ter problemas que não aparecem no Windows.
+- No Linux, os atalhos globais, a detecção de jogos e a Cha-chan rindo da sua morte no Bloodborne usam o X11. Numa sessão Wayland o app abre pelo XWayland, e a tela da live é escolhida no seletor do sistema. O som da live vem pelo PipeWire, sem o som do próprio Charretecord.
+
+#### Melhorias
+
+- As atualizações do Linux chegam pelo app, conferidas pela mesma assinatura das versões do Windows. No .deb e no .pacman o sistema pede a sua senha para instalar.
+
 ### 1.7.24 · Mais privacidade para quem usa o Charretecord · Hotfix
 
 <sub>02/12/2026</sub>
