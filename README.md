@@ -447,5 +447,7 @@ O app é o Discord da web com o Charretecord, no formato de celular: a lista de 
 - **Funciona:** conversa, chamadas de voz, assistir às lives e câmeras dos amigos (toque na live para abrir em tela cheia deitada e toque de novo para voltar) e a sala compartilhada com o PC (use a mesma senha da sala).
 - **Cha-chan:** fica só no app, como bichinho virtual. Ela não passeia pela tela e não reage aos jogos, e é separada da Cha-chan do PC.
 - **Só no PC:** transmitir live e câmera, atalhos do teclado e do mouse e jogos detectados.
+- **Configurações:** as do Discord demoram para abrir e podem travar um pouco no celular, porque são as mesmas do Discord de PC. A senha da sala fica num botão próprio (a chave, na barra de cima), sem precisar entrar nelas.
+- **Chamada:** as vozes saem pelo viva-voz, ou pelo fone se houver um conectado.
 
 As atualizações chegam pelo app, conferidas pela mesma assinatura. Todo APK é assinado com a mesma chave, então dá para instalar uma versão nova por cima sem perder nada.
