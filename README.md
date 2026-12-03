@@ -8,7 +8,7 @@
 
 A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vão direto de PC para PC, sem passar pelos servidores dele. Os botões de transmitir e de câmera do próprio Discord já usam o Charrete Live, então você usa tudo do jeito de sempre.
 
-- Precisa do Windows 10 22H2 ou mais novo. Também tem uma [versão para Linux](#linux), que ainda não foi testada num Linux de verdade.
+- Precisa do Windows 10 22H2 ou mais novo. Também tem uma [versão para Linux](#linux) e um [app para Android](#android), ambos experimentais: ainda não foram testados num Linux nem num celular de verdade.
 - É um programa separado: não mexe no Discord instalado, e os dois podem ficar abertos ao mesmo tempo.
 - Cada live aceita até 5 espectadores (dá para mudar nas opções).
 - Só quem usa o Charretecord, com a mesma senha da sala, vê as suas lives e a sua câmera.
@@ -41,7 +41,8 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 ## Sumário
 
 - [Começar a usar em 5 passos](#começar-a-usar-em-5-passos)
-- [Linux](#linux)
+- [Linux](#linux) (experimental)
+- [Android](#android) (experimental)
 
 1. [Instalar](#1-instalar)
 2. [Configurar a sala](#2-configurar-a-sala)
@@ -431,3 +432,20 @@ As atualizações chegam pelo app, como no Windows, conferidas pela mesma assina
 - **Atalhos do teclado e do mouse:** funcionam nos jogos e nas janelas do X11. Para valerem em qualquer janela do Wayland e com os botões laterais do mouse, adicione seu usuário ao grupo `input` (`sudo usermod -aG input $USER`), saia da conta e entre de novo. Esse grupo deixa programas lerem o teclado, então só faça isso se confiar nos programas que você roda.
 - **Cha-chan rindo da sua morte no Bloodborne:** experimental, só com o jogo numa janela do X11/XWayland.
 - **Só no Windows:** prioridade da placa de vídeo durante a live e devolução de memória com o app minimizado.
+
+## Android
+
+> [!WARNING]
+> **O app para Android é experimental e ainda não foi testado num celular de verdade**, só num emulador. Pode ter problemas que não aparecem no PC, ou nem abrir em alguns aparelhos. Se testar, conte o que aconteceu numa [issue](https://github.com/Augusto-ALN/charretecord-releases/issues), com o modelo do celular e a versão do Android.
+
+Precisa do Android 8 ou mais novo. Na [página de versões](https://github.com/Augusto-ALN/charretecord-releases/releases/latest), baixe o `Charretecord-Android-x.y.z.apk` pelo navegador do celular e abra o arquivo. O Android pede para permitir a instalação de apps daquele navegador; o Play Protect também pode mostrar um aviso por ser um app de fora da loja (toque em **Instalar mesmo assim**).
+
+**Por que não está na Play Store?** O Charretecord não recebe dinheiro, então também não vai gastar com ele: publicar na loja tem custo. Ele segue sendo feito com amor, e o APK fica aqui, de graça.
+
+O app é o Discord da web com o Charretecord, no formato de celular: a lista de servidores e canais e a conversa ocupam a tela uma de cada vez (toque num canal para abrir a conversa; volte pela seta, pelo voltar do Android ou deslizando para o lado).
+
+- **Funciona:** conversa, chamadas de voz, assistir às lives e câmeras dos amigos (toque na live para abrir em tela cheia deitada e toque de novo para voltar) e a sala compartilhada com o PC (use a mesma senha da sala).
+- **Cha-chan:** fica só no app, como bichinho virtual. Ela não passeia pela tela e não reage aos jogos, e é separada da Cha-chan do PC.
+- **Só no PC:** transmitir live e câmera, atalhos do teclado e do mouse e jogos detectados.
+
+As atualizações chegam pelo app, conferidas pela mesma assinatura. Todo APK é assinado com a mesma chave, então dá para instalar uma versão nova por cima sem perder nada.
