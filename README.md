@@ -4,6 +4,8 @@
 
 <p align="center">O Discord de sempre, com lives e câmeras que vão direto do seu PC para o PC dos seus amigos.</p>
 
+<p align="center"><b>🔞 Somente para maiores de 18 anos.</b></p>
+
 <p align="center"><a href="https://github.com/Augusto-ALN/charretecord-releases/releases/latest"><b>⬇ Baixar a versão mais recente</b></a></p>
 
 A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vão direto de PC para PC, sem passar pelos servidores dele. Os botões de transmitir e de câmera do próprio Discord já usam o Charrete Live, então você usa tudo do jeito de sempre.
