@@ -28,7 +28,7 @@ A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vã
    - **Você recebeu a senha da sala:** Configurações do usuário (engrenagem) → **Plugins** → **CharreteLive** → cole em **Senha da sala** → **Aplicar**.
    - **Você é o primeiro do grupo:** no mesmo lugar, clique em **Gerar senha forte** → **Aplicar**, e depois convide os amigos pela call. Veja [Configurar a sala](#2-configurar-a-sala).
 4. **Entre num canal de voz com os amigos.** No painel "Voz conectada" aparece a linha **Charrete Live** com a bolinha verde e o mesmo `sala XXXX` em todos os PCs.
-5. **Transmita ou assista.** Use o botão de **compartilhar tela** ou de **câmera** do próprio Discord para transmitir. Para assistir, clique no selo **AO VIVO** ao lado do nome de quem está transmitindo.
+5. **Transmita ou assista.** Use o botão de **compartilhar tela** ou de **câmera** do próprio Discord e escolha **CharreteLive** para transmitir. Para assistir, clique no selo **AO VIVO** ao lado do nome de quem está transmitindo.
 
 Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do topo).
 
@@ -43,6 +43,7 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 - [Começar a usar em 5 passos](#começar-a-usar-em-5-passos)
 - [Linux](#linux) (experimental)
 - [Android](#android) (experimental)
+- [Jogar junto](#jogar-junto-beta) (beta)
 
 1. [Instalar](#1-instalar)
 2. [Configurar a sala](#2-configurar-a-sala)
@@ -142,7 +143,12 @@ Quando você entra num canal de voz, aparece a linha **Charrete Live** no painel
 
 <img align="right" src="guia/chachan/apontando.png" width="110" alt="Cha-chan apontando">
 
-Use o botão de **compartilhar tela** do próprio Discord: o do painel "Voz conectada" ou o da barra da chamada. Ele abre o seletor do Charrete Live:
+Use o botão de **compartilhar tela** do próprio Discord: o do painel "Voz conectada" ou o da barra da chamada. Ele pergunta qual live você quer:
+
+- **Live do Discord**: a transmissão normal do Discord, que quem não usa o Charretecord também vê.
+- **CharreteLive**: direto de PC para PC, em alta qualidade, para quem usa o Charretecord com a mesma senha de sala.
+
+Escolhendo a CharreteLive, abre o seletor do Charrete Live:
 
 <img src="guia/seletor.png" width="680" alt="Seletor de fonte com abas Jogos, Telas e Aplicativos e opções de resolução, FPS e áudio">
 
@@ -235,7 +241,7 @@ Passe o mouse em cima de uma live para ver os controles e as estatísticas da co
 
 ## 8. Câmera
 
-O botão de **câmera** do Discord (no painel "Voz conectada" ou na barra da chamada) liga a câmera pelo Charrete Live, direto de PC para PC, em 720p.
+O botão de **câmera** do Discord (no painel "Voz conectada" ou na barra da chamada) pergunta se você quer a **câmera do Discord** ou a **câmera CharreteLive**, que vai direto de PC para PC, em 720p.
 
 - A câmera de quem ligar aparece **sozinha** para todos na chamada, com o selo verde **CÂMERA**. Para não abrir sozinha, desligue **Mostrar câmeras automaticamente** nas opções: aí ela aparece com o botão **Ver câmera**.
 - A sua aparece espelhada, com o selo **SUA CÂMERA**. O **✕** nela desliga a câmera.
@@ -290,6 +296,8 @@ Os atalhos funcionam **em qualquer janela**, até com um jogo em tela cheia aber
 O Charretecord vem com o volume de voz liberado até **1000%** (no Discord, o máximo é 200%). Durante a chamada, clique com o botão direito no amigo → **Volume do usuário** e arraste além dos 100%.
 
 Para mudar esse limite, vá em Configurações → Charretecord → Plugins → **VolumeBooster**.
+
+**Vozes niveladas e sem cortes (PC):** o Charretecord nivela as vozes da chamada (quem fala baixo sobe, quem grita não estoura) e guarda um pouquinho de áudio de cada pessoa, para a voz não picotar quando a internet de alguém oscila. As duas opções ficam no **VolumeBooster**: **Nivelar as vozes** e **Voz sem cortes** (quanto mais forte, mais atraso).
 
 **Áudio de alguém sumiu?** O Charretecord tenta recuperar sozinho em poucos segundos. Se não voltar, clique com o botão direito na pessoa → **Reiniciar o áudio desta pessoa**: o áudio dela é recriado na hora, sem sair da chamada.
 
@@ -358,6 +366,7 @@ Ficam em Configurações → Charretecord → Plugins → **CharreteLive**:
 | Codec | Formato do vídeo. O automático usa H.264 pela placa de vídeo. | Automático |
 | Áudio por padrão | Se o seletor já abre com o som do PC marcado. | Ligado |
 | Máximo de espectadores | Quantas pessoas podem assistir à sua live (e à sua câmera). Cada uma usa parte do seu upload. | 5 |
+| Jogar junto (beta) | Quem assiste pode pedir para controlar o jogo da sua live. Você aprova cada pedido. Veja [Jogar junto](#jogar-junto-beta). | Ligado |
 | Detectar jogos | Reconhece jogos e programas abertos em tela cheia. | Ligado |
 | Notificar jogo | Mostra "Transmitir jogo?" quando um jogo abre durante a chamada. | Ligado |
 | Brokers, STUN e TURN | Servidores de encontro e de conexão. Só mexa se alguém do grupo pedir. | já configurados |
@@ -408,6 +417,19 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 **Em breve:** skins novas para a Cha-chan, liberadas conforme o tempo de vida dela.
 
 ---
+
+## Jogar junto (beta)
+
+> **Beta, em teste e ainda incompleto.** Só no Windows, só na CharreteLive (não na live do Discord).
+
+Quem assiste a sua live pode pedir para jogar junto, como num Parsec, mas no jogo que você está transmitindo:
+
+- **Quem assiste:** no quadro da live, clique em **🎮** para pedir. Quando a pessoa aceitar, clique no vídeo para prender o mouse: o teclado e o mouse vão para o jogo dela. **Esc** solta o mouse. Se você tiver um controle conectado, ele vai junto. **⏏** devolve o controle.
+- **Quem transmite:** aparece o pedido, e você escolhe o que liberar: **teclado e mouse** e/ou **controle**. O botão **🎮** na sua live ou o atalho **Ctrl + Shift + F12** tira o controle de todo mundo na hora.
+- O teclado e o mouse só entram no programa que você está transmitindo, quando ele está na frente. Numa live da tela inteira, entram em qualquer janela, menos no próprio Charretecord.
+- O controle de quem assiste vira um **controle de Xbox virtual** no seu PC. Para isso, instale o driver [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest) no PC de quem transmite.
+- Limitações: alguns jogos com anticheat ignoram esse controle; jogos abertos como administrador precisam do Charretecord aberto como administrador também.
+- Para desligar de vez: Configurações → Plugins → CharreteLive → **Jogar junto**.
 
 ## Linux
 
