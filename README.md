@@ -43,6 +43,8 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 - [Começar a usar em 5 passos](#começar-a-usar-em-5-passos)
 - [Linux](#linux) (experimental)
 - [Android](#android) (experimental)
+- [Charrete FM](#charrete-fm) (ouvir o YouTube junto)
+- [Figurinhas da Cha-chan](#figurinhas-da-cha-chan)
 - [Modificador de voz](#modificador-de-voz)
 - [Jogar junto](#jogar-junto-beta) (beta)
 
@@ -421,17 +423,34 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 
 ---
 
+## Charrete FM
+
+> Só no PC.
+
+Ouça músicas e vídeos do YouTube junto com a sala, todo mundo no mesmo ponto. Na chamada, clique no **📻** do painel de voz (ao lado do modificador de voz).
+
+- Cole um link do YouTube e clique em **Tocar agora**, ou em **Pôr na fila** se já tiver algo tocando.
+- Quem está na sala ouve junto: com **Onde as lives aparecem** em *Mesmo canal de voz*, são as pessoas do seu canal; em *Sempre*, todos com a mesma senha.
+- **Pausar, pular, parar, a barra de tempo e a fila valem para todos.**
+- **O volume e o mudo são só seus**: o controle fica no topo do painel. Mutar não para a música dos outros, e ao desmutar você volta no ponto certo.
+- Cada PC toca direto do YouTube: a música não gasta a internet de quem colocou.
+- Alguns vídeos têm o tocar fora do YouTube bloqueado pelo dono; a Charrete FM avisa e pula para o próximo.
+
+## Figurinhas da Cha-chan
+
+Na barra do chat, ao lado dos botões de emoji e GIF, clique no **rosto da Cha-chan** e escolha uma das 20 figurinhas. Ela vai como imagem: **todo mundo vê**, até quem não usa o Charretecord.
+
 ## Modificador de voz
 
 > Só no PC. Vem **desligado**.
 
-Na chamada, clique no **🎭** ao lado do botão da Charrete Soundboard.
+Na chamada, clique no botão da **Cha-chan gritando**, ao lado do botão da Charrete Soundboard.
 
 - Ligue a chave e escolha um modelo: **Voz normal**, cabra, robô, monstro, esquilo, criança, gigante, rádio, telefone, caverna ou alien. O **▶** de cada modelo deixa você ouvir a sua voz com ele antes de usar.
 - **Editar modelos** abre o editor: crie um modelo novo e junte efeitos na ordem que quiser (tom, timbre, robô, tremolo, chorus, eco, reverb, distorção, filtro, equalizador e volume), cada um com os seus controles. Editar um modelo pronto salva uma cópia sua.
 - **Exportar** baixa o modelo como um arquivo `.json`; **Importar** abre arquivos de outras pessoas. Assim dá para trocar vozes com os amigos.
-- Se você ligar o modificador já dentro da chamada, saia e entre de novo para ele valer. Trocar de modelo depois disso é na hora.
-- A **supressão de ruído (Krisp)** do Discord pode apagar parte dos efeitos: se a voz sair estranha, desligue-a nas configurações de voz.
+- Ligar, desligar e trocar de modelo valem na hora, até no meio da chamada. Se o painel avisar que não achou o seu microfone, saia e entre de novo na chamada.
+- O efeito entra depois da supressão de ruído do Discord, então ela não apaga o efeito.
 
 ## Jogar junto (beta)
 
@@ -462,7 +481,13 @@ Quem assiste a sua live pode pedir para jogar junto, como num Parsec, mas no jog
 - Quem joga recebe a live a **60 FPS acima de tudo**: 720p, bitrate moderado e prioridade na rede; se faltar placa ou internet, a nitidez cai antes dos quadros. Quem só assiste fica em 720p a 30 FPS enquanto alguém joga.
 - O painel mostra os FPS que a live está enviando e os que a captura está entregando. Se a captura ficar abaixo de 60 com o jogo aberto, o limite é o PC de quem transmite, não a internet.
 
-**Limitações:** alguns jogos com anticheat ignoram esse controle; jogos abertos como administrador precisam do Charretecord aberto como administrador também. Para desligar de vez: Configurações → Plugins → CharreteLive → **Jogar junto**.
+**Se o teclado ou o mouse não entrarem:**
+
+- Se quem transmite deixou o Charretecord na frente (por exemplo, ao aceitar o pedido), o jogo volta para a frente sozinho na primeira tecla ou clique. Outro programa na frente continua barrado, e quem joga vê um aviso.
+- No modo **Câmera (FPS)**, clique ou aperte uma tecla para prender o mouse; o clique também vale no jogo.
+- Jogo aberto como administrador: o Windows barra os comandos e os dois veem um aviso. Abra o Charretecord como administrador também.
+
+**Limitações:** alguns jogos com anticheat ignoram esse controle. Para desligar de vez: Configurações → Plugins → CharreteLive → **Jogar junto**.
 
 ## Linux
 

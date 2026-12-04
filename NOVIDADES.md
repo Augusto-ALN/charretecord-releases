@@ -54,6 +54,26 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.32 · Charrete FM, figurinhas e Jogar junto mais firme · Atualização
+
+<sub>04/12/2026</sub>
+
+*Cole um link do YouTube e a sala inteira ouve junto na Charrete FM. E chegaram 20 figurinhas da Cha-chan para mandar no chat.*
+
+#### Novidades
+
+- Charrete FM: botão 📻 no painel de voz. Cole um link do YouTube e todo mundo da sala ouve a mesma música, no mesmo ponto. Dá para pôr na fila, pausar, pular e voltar ou adiantar para todos.
+- Charrete FM: o volume e o mudo são só seus, sem mexer na música dos outros. Cada PC toca direto do YouTube, então a música não gasta a internet de quem colocou. Por enquanto, só no PC.
+- Figurinhas da Cha-chan: botão com o rosto dela na barra do chat, com 20 figurinhas (rindo, com fome, dormindo, brava, apaixonada e mais). Todo mundo vê, mesmo quem não usa o Charretecord.
+
+#### Melhorias
+
+- O botão do modificador de voz agora é a Cha-chan soltando a voz.
+
+#### Correções
+
+- Modificador de voz: agora os amigos ouvem o efeito, e ligar, desligar ou trocar de voz no meio da chamada vale na hora, sem sair e entrar de novo. O efeito entra depois da supressão de ruído do Discord.
+
 ### 1.7.31 · Modificador de voz e sala mais fácil de criar · Atualização
 
 <sub>04/12/2026</sub>
