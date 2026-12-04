@@ -430,11 +430,13 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 Ouça músicas e vídeos do YouTube junto com a sala, todo mundo no mesmo ponto. Na chamada, clique no **📻** do painel de voz (ao lado do modificador de voz).
 
 - Cole um link do YouTube e clique em **Tocar agora**, ou em **Pôr na fila** se já tiver algo tocando.
+- **Playlists:** cole o link de uma playlist (pública ou não listada) e ela entra inteira na fila, até 100 vídeos. Se o link for de um vídeo dentro da playlist, começa por ele. Os mixes automáticos do YouTube não entram.
+- **Sem anúncios:** a Charrete FM bloqueia os anúncios do YouTube (pelo plugin BetterYouTubeEmbeds, que ela liga sozinha).
 - Quem está na sala ouve junto: com **Onde as lives aparecem** em *Mesmo canal de voz*, são as pessoas do seu canal; em *Sempre*, todos com a mesma senha.
 - **Pausar, pular, parar, a barra de tempo e a fila valem para todos.**
 - **O volume e o mudo são só seus**: o controle fica no topo do painel. Mutar não para a música dos outros, e ao desmutar você volta no ponto certo.
 - Cada PC toca direto do YouTube: a música não gasta a internet de quem colocou.
-- Alguns vídeos têm o tocar fora do YouTube bloqueado pelo dono; a Charrete FM avisa e pula para o próximo.
+- Muitos vídeos que o dono bloqueia fora do YouTube voltam a tocar sozinhos em alguns segundos. Se não voltar, a Charrete FM avisa e pula para o próximo.
 
 ## Figurinhas da Cha-chan
 
@@ -474,7 +476,7 @@ Quem assiste a sua live pode pedir para jogar junto, como num Parsec, mas no jog
 - O pedido mostra o que liberar: **teclado**, **mouse** e/ou **controle**.
 - Enquanto alguém joga, um **painel no topo da tela** mostra quem está jogando e o que cada um pode usar. Um clique libera ou bloqueia cada coisa; **Tirar** tira o controle da pessoa. **Ctrl + Shift + F12** tira o controle de todo mundo na hora, de qualquer lugar.
 - O teclado e o mouse só entram no programa da live, quando ele está na frente (o painel avisa se não estiver). Numa live da tela inteira, entram em qualquer janela, menos no próprio Charretecord.
-- O controle de quem joga vira um **controle de Xbox virtual** no seu PC: instale o driver [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest).
+- O controle de quem joga vira um **controle de Xbox virtual** no seu PC. Ele precisa do driver [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest): se faltar, o painel mostra **Instalar o driver**, que baixa o instalador oficial, confere a assinatura e abre (aceite o pedido do Windows). Depois, clique em 🎮 Controle de novo.
 
 **Fluidez**
 
@@ -485,6 +487,7 @@ Quem assiste a sua live pode pedir para jogar junto, como num Parsec, mas no jog
 
 - Se quem transmite deixou o Charretecord na frente (por exemplo, ao aceitar o pedido), o jogo volta para a frente sozinho na primeira tecla ou clique. Outro programa na frente continua barrado, e quem joga vê um aviso.
 - No modo **Câmera (FPS)**, clique ou aperte uma tecla para prender o mouse; o clique também vale no jogo.
+- Se aparecer **"Seus comandos não estão chegando"**, os dois precisam estar com o Charretecord atualizado.
 - Jogo aberto como administrador: o Windows barra os comandos e os dois veem um aviso. Abra o Charretecord como administrador também.
 
 **Limitações:** alguns jogos com anticheat ignoram esse controle. Para desligar de vez: Configurações → Plugins → CharreteLive → **Jogar junto**.

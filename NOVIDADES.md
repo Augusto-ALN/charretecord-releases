@@ -54,6 +54,21 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.33 · Charrete FM sem anúncios e com playlists · Hotfix
+
+<sub>04/12/2026</sub>
+
+*A Charrete FM toca playlists inteiras e sem anúncios, o controle virtual do Jogar junto instala o driver com um clique e os botões do painel de voz ganharam uma segunda fileira.*
+
+#### Novidades
+
+- Charrete FM: cole o link de uma playlist do YouTube e ela entra inteira na fila (até 100 vídeos). Link de um vídeo dentro da playlist começa por ele.
+
+#### Melhorias
+
+- Charrete FM: os anúncios do YouTube são bloqueados, e muitos vídeos que o dono não deixava tocar fora do YouTube agora tocam.
+- Painel de voz: com mais de 4 botões, os outros vão para uma segunda fileira em vez de ficarem espremidos.
+
 ### 1.7.32 · Charrete FM, figurinhas e Jogar junto mais firme · Atualização
 
 <sub>04/12/2026</sub>
