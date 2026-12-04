@@ -48,6 +48,16 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.36 · Live expandida acompanha o tamanho da janela · Hotfix
+
+<sub>04/12/2026</sub>
+
+*A live expandida na chamada agora diminui junto com a janela do Charretecord.*
+
+#### Correções
+
+- Lives: com uma live expandida na chamada, diminuir a janela do Charretecord encolhe a live junto, sem cortar a imagem para o lado.
+
 ### 1.7.35 · Charrete FM, modificador de voz, figurinhas e Jogar junto · Atualização
 
 <sub>04/12/2026</sub>
