@@ -54,6 +54,16 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.34 · Jogar junto funcionando de novo, com o driver do controle incluso · Hotfix
+
+<sub>04/12/2026</sub>
+
+*O teclado, o mouse e o controle do Jogar junto voltam a chegar no PC de quem transmite, e o driver do controle virtual agora vem junto com o Charretecord.*
+
+#### Correções
+
+- Jogar junto: o teclado, o mouse e o controle de quem joga voltam a chegar no jogo de quem transmite. O processo que entrega os comandos não abria.
+
 ### 1.7.33 · Charrete FM sem anúncios e com playlists · Hotfix
 
 <sub>04/12/2026</sub>

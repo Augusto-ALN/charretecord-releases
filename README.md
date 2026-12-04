@@ -476,7 +476,7 @@ Quem assiste a sua live pode pedir para jogar junto, como num Parsec, mas no jog
 - O pedido mostra o que liberar: **teclado**, **mouse** e/ou **controle**.
 - Enquanto alguém joga, um **painel no topo da tela** mostra quem está jogando e o que cada um pode usar. Um clique libera ou bloqueia cada coisa; **Tirar** tira o controle da pessoa. **Ctrl + Shift + F12** tira o controle de todo mundo na hora, de qualquer lugar.
 - O teclado e o mouse só entram no programa da live, quando ele está na frente (o painel avisa se não estiver). Numa live da tela inteira, entram em qualquer janela, menos no próprio Charretecord.
-- O controle de quem joga vira um **controle de Xbox virtual** no seu PC. Ele precisa do driver [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest): se faltar, o painel mostra **Instalar o driver**, que baixa o instalador oficial, confere a assinatura e abre (aceite o pedido do Windows). Depois, clique em 🎮 Controle de novo.
+- O controle de quem joga vira um **controle de Xbox virtual** no seu PC, pelo driver [ViGEmBus](https://github.com/nefarius/ViGEmBus), que **já vem com o Charretecord** (como no Parsec). Na primeira vez em que alguém joga com controle, o Windows pede permissão de administrador uma vez, o driver instala sem janelas e o controle conecta sozinho quando termina.
 
 **Fluidez**
 
