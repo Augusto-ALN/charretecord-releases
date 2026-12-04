@@ -422,14 +422,29 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 
 > **Beta, em teste e ainda incompleto.** Só no Windows, só na CharreteLive (não na live do Discord).
 
-Quem assiste a sua live pode pedir para jogar junto, como num Parsec, mas no jogo que você está transmitindo:
+Quem assiste a sua live pode pedir para jogar junto, como num Parsec, mas no jogo que você está transmitindo.
 
-- **Quem assiste:** no quadro da live, clique em **🎮** para pedir. Quando a pessoa aceitar, clique no vídeo para prender o mouse: o teclado e o mouse vão para o jogo dela. **Esc** solta o mouse. Se você tiver um controle conectado, ele vai junto. **⏏** devolve o controle.
-- **Quem transmite:** aparece o pedido, e você escolhe o que liberar: **teclado e mouse** e/ou **controle**. O botão **🎮** na sua live ou o atalho **Ctrl + Shift + F12** tira o controle de todo mundo na hora.
-- O teclado e o mouse só entram no programa que você está transmitindo, quando ele está na frente. Numa live da tela inteira, entram em qualquer janela, menos no próprio Charretecord.
-- O controle de quem assiste vira um **controle de Xbox virtual** no seu PC. Para isso, instale o driver [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest) no PC de quem transmite.
-- Limitações: alguns jogos com anticheat ignoram esse controle; jogos abertos como administrador precisam do Charretecord aberto como administrador também.
-- Para desligar de vez: Configurações → Plugins → CharreteLive → **Jogar junto**.
+**Quem joga**
+
+- Com a live aberta, clique no **🎮** da barra de baixo da chamada (ao lado do botão de desligar) para pedir. Quando aceitarem, aparece uma bolinha verde: clique de novo para jogar.
+- A live abre em **tela cheia** e tudo vai para o jogo, inclusive o Esc. **Alt + Esc** sai do Jogar junto.
+- **Mouse:** no modo **cursor** (o padrão), o ponteiro vai para o mesmo ponto em que você aponta na live, bom para MOBA, menus e estratégia. **Alt + M** troca para o modo **FPS**, que prende o mouse e manda só o movimento, para jogos de tiro.
+- Se você tiver um controle conectado, ele vai junto (se quem transmite liberar).
+- O **⏏** no quadro da live devolve o controle.
+
+**Quem transmite**
+
+- O pedido mostra o que liberar: **teclado**, **mouse** e/ou **controle**.
+- Enquanto alguém joga, um **painel no topo da tela** mostra quem está jogando e o que cada um pode usar. Um clique libera ou bloqueia cada coisa; **Tirar** tira o controle da pessoa. **Ctrl + Shift + F12** tira o controle de todo mundo na hora, de qualquer lugar.
+- O teclado e o mouse só entram no programa da live, quando ele está na frente (o painel avisa se não estiver). Numa live da tela inteira, entram em qualquer janela, menos no próprio Charretecord.
+- O controle de quem joga vira um **controle de Xbox virtual** no seu PC: instale o driver [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest).
+
+**Fluidez**
+
+- Quem joga recebe a live a **60 FPS acima de tudo**: 720p, bitrate moderado e prioridade na rede; se faltar placa ou internet, a nitidez cai antes dos quadros. Quem só assiste fica em 720p a 30 FPS enquanto alguém joga.
+- O painel mostra os FPS que a live está enviando e os que a captura está entregando. Se a captura ficar abaixo de 60 com o jogo aberto, o limite é o PC de quem transmite, não a internet.
+
+**Limitações:** alguns jogos com anticheat ignoram esse controle; jogos abertos como administrador precisam do Charretecord aberto como administrador também. Para desligar de vez: Configurações → Plugins → CharreteLive → **Jogar junto**.
 
 ## Linux
 

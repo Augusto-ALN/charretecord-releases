@@ -54,6 +54,16 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.30 · Jogar junto mais fácil de achar e mais estável · Hotfix
+
+<sub>04/12/2026</sub>
+
+*O Jogar junto ganhou botão na barra da chamada, tela cheia, mouse que acompanha o cursor e prioridade total para os 60 FPS de quem joga.*
+
+#### Melhorias
+
+- Jogar junto: quem joga recebe a live a 60 FPS acima de tudo. A captura sobe para 60 FPS, a imagem vai em 720p com bitrate moderado e prioridade na rede (numa internet que oscila, isso trava bem menos que bitrate alto), e a nitidez cai antes dos quadros. Enquanto alguém joga, quem só assiste fica em 720p a 30 FPS, para a placa de vídeo sobrar para quem joga. O mouse e o controle vão por um canal próprio que não espera pacotes perdidos.
+
 ### 1.7.29 · Live do Discord ou CharreteLive: você escolhe · Atualização
 
 <sub>04/12/2026</sub>
