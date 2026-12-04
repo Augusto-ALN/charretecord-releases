@@ -41,7 +41,7 @@ Experimental: com a reação a eventos de tela ligada, ela percebe quando você 
 
 ## No Brasil
 
-Desde 12/08/2026, por ordem da ANPD, as transmissões ao vivo (Go Live) do Discord estão suspensas no Brasil, e o recurso do Discord foi negado em 19/11/2026. Segundo o próprio Discord, a medida também atinge chamadas de vídeo e o compartilhamento de tela. Texto e voz continuam funcionando.
+Desde 12/08/2026, por ordem da ANPD, as transmissões ao vivo (Go Live) do Discord estão suspensas no Brasil, e o recurso do Discord foi negado em 19/11/2026. Segundo o próprio Discord, a medida também atinge chamadas de vídeo e o compartilhamento de tela. Texto e voz continuam funcionando. Agora a Justiça Federal liberou as lives do Discord de novo: no Charretecord você escolhe, a cada live ou câmera, entre a do Discord e a CharreteLive.
 
 Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-11/anpd-rejeita-recurso-do-discord-e-mantem-lives-suspensas-no-pais), [Olhar Digital](https://olhardigital.com.br/2026/11/19/internet-e-redes-sociais/anpd-nega-recurso-do-discord-e-mantem-lives-suspensas-no-brasil), [Carta Capital](https://www.cartacapital.com.br/toquetec/discord-suspende-recursos-de-video-no-brasil-apos-determinacao-da-anpd/).
 
@@ -53,6 +53,65 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 </table>
 
 ## Notas de atualização
+
+### 1.7.29 · Live do Discord ou CharreteLive: você escolhe · Atualização
+
+<sub>04/12/2026</sub>
+
+*Com as lives do Discord liberadas de novo, o Charretecord pergunta a cada live ou câmera se você quer usar a do Discord ou a CharreteLive. E chegou o Jogar junto, em teste.*
+
+#### Novidades
+
+- PC: ao abrir uma live ou ligar a câmera, você escolhe entre a do Discord e a CharreteLive (até 4K 60 FPS, de PC para PC). Quem assiste pelo Discord vê pelo Discord, e quem usa o Charretecord vê as duas.
+
+#### Melhorias
+
+- PC: as vozes da chamada ficam niveladas (quem fala baixo sobe, quem grita não estoura) e com um pouco mais de buffer contra cortes quando a internet de alguém oscila. Dá para desligar ou ajustar no Volume Booster.
+
+### 1.7.28 · Android: som da chamada e senha da sala a um toque · Hotfix
+
+<sub>03/12/2026</sub>
+
+*No celular, as vozes da chamada saem pelo viva-voz ou pelo fone, e a senha da sala tem um botão próprio.*
+
+#### Novidades
+
+- Android: botão com a chave na barra de cima para a senha da sala, sem passar pelas configurações do Discord, que demoram para abrir no celular.
+
+#### Melhorias
+
+- Android: as novidades cabem na tela do celular, e a lista de servidores e canais escondida atrás da conversa não pesa mais enquanto você conversa.
+
+#### Correções
+
+- Android: as vozes dos amigos na chamada saem pelo viva-voz (ou pelo fone, se houver um conectado), e não mais pelo alto-falante de ouvido, onde quase não dava para ouvir. Os botões de volume ajustam o volume da chamada.
+
+### 1.7.27 · Charretecord no Android (experimental) · Atualização
+
+<sub>03/12/2026</sub>
+
+*O Charretecord agora tem app para Android, fora da Play Store: conversa, chamada de voz, as lives dos seus amigos e a Cha-chan no celular. É experimental: ainda não foi testado num celular de verdade, só num emulador.*
+
+#### Novidades
+
+- App para Android (APK), no site e na página de releases. Assiste às lives com a mesma senha de sala do PC: toque na live para ver em tela cheia, deitada, e toque de novo para voltar. A chamada de voz continua com o app em segundo plano. Transmitir e os atalhos continuam só no PC.
+- Visual de celular, parecido com o app oficial: a lista e a conversa abrem uma de cada vez (deslize ou use o voltar), as configurações e o perfil cabem na tela, o cartão de quem você toca sobe de baixo e a chamada tem quadros grandes com os controles num painel embaixo.
+- A Cha-chan também no celular: dá para dar comida, cerveja, brincar e pôr para dormir. Lá ela não passeia pela tela, e a do celular é outra, separada da do PC.
+
+#### Melhorias
+
+- O app de Android avisa quando sai versão nova e baixa a atualização. O Android só aceita instalar por cima se o APK tiver a mesma assinatura.
+
+### 1.7.26 · Correções na live · Hotfix
+
+<sub>03/12/2026</sub>
+
+*A live funciona com o Charretecord aberto como administrador, e a sua prévia em tela cheia não vira mais um espelho na transmissão.*
+
+#### Correções
+
+- Com o Charretecord aberto como administrador, a live não dá mais o erro "Could not start video source".
+- Com a sua própria live em tela cheia, a janela do Charretecord fica fora da transmissão: quem assiste vê o que está atrás dela, e não a imagem se repetindo e ficando verde.
 
 ### 1.7.25 · Versão para Linux (ainda não testada) · Atualização
 
