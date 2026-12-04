@@ -54,6 +54,18 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.31 · Modificador de voz e sala mais fácil de criar · Atualização
+
+<sub>04/12/2026</sub>
+
+*Chegou o modificador de voz, com modelos que você cria, importa e exporta. A primeira live agora ensina a montar a sala, e o mouse do Jogar junto percebe sozinho quando o jogo usa ele para a câmera.*
+
+#### Novidades
+
+- Modificador de voz: botão 🎭 ao lado do Charrete Soundboard, desligado por padrão. Vem com modelos prontos (cabra, robô, monstro, esquilo, rádio, caverna e outros) e você ouve antes de usar na chamada.
+- Modificador de voz: crie seus próprios modelos juntando efeitos (tom, timbre, robô, eco, reverb, chorus, distorção, filtro, equalizador e mais) e exporte ou importe como arquivo para trocar com os amigos. Por enquanto, só no PC.
+- Na primeira live ou câmera sem sala, abre um mini tutorial da Cha-chan explicando a sala e, no fim, a tela para colar a senha do grupo ou gerar uma forte.
+
 ### 1.7.30 · Jogar junto mais fácil de achar e mais estável · Hotfix
 
 <sub>04/12/2026</sub>

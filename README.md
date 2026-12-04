@@ -43,6 +43,7 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 - [Começar a usar em 5 passos](#começar-a-usar-em-5-passos)
 - [Linux](#linux) (experimental)
 - [Android](#android) (experimental)
+- [Modificador de voz](#modificador-de-voz)
 - [Jogar junto](#jogar-junto-beta) (beta)
 
 1. [Instalar](#1-instalar)
@@ -95,6 +96,8 @@ No Linux, veja [Linux](#linux).
 ## 2. Configurar a sala
 
 Todo mundo que vai transmitir e assistir junto precisa usar a mesma **senha da sala**. É ela que separa o seu grupo do resto do mundo: tudo é criptografado com ela, e quem não tem a senha não vê as lives nem quem está online.
+
+> Se você tentar abrir uma live ou a câmera sem ter sala, o Charretecord mostra um mini tutorial da Cha-chan e, no fim, a tela para colar a senha do grupo ou gerar uma forte. Depois de aplicar, **Continuar para a live** segue de onde você parou. O mesmo tutorial abre pelo botão **Configurar a sala** no painel da live.
 
 1. Abra **Configurações do usuário** (a engrenagem no canto inferior esquerdo).
 2. Na seção **Charretecord**, entre em **Plugins** e procure **CharreteLive**.
@@ -418,6 +421,18 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 
 ---
 
+## Modificador de voz
+
+> Só no PC. Vem **desligado**.
+
+Na chamada, clique no **🎭** ao lado do botão da Charrete Soundboard.
+
+- Ligue a chave e escolha um modelo: **Voz normal**, cabra, robô, monstro, esquilo, criança, gigante, rádio, telefone, caverna ou alien. O **▶** de cada modelo deixa você ouvir a sua voz com ele antes de usar.
+- **Editar modelos** abre o editor: crie um modelo novo e junte efeitos na ordem que quiser (tom, timbre, robô, tremolo, chorus, eco, reverb, distorção, filtro, equalizador e volume), cada um com os seus controles. Editar um modelo pronto salva uma cópia sua.
+- **Exportar** baixa o modelo como um arquivo `.json`; **Importar** abre arquivos de outras pessoas. Assim dá para trocar vozes com os amigos.
+- Se você ligar o modificador já dentro da chamada, saia e entre de novo para ele valer. Trocar de modelo depois disso é na hora.
+- A **supressão de ruído (Krisp)** do Discord pode apagar parte dos efeitos: se a voz sair estranha, desligue-a nas configurações de voz.
+
 ## Jogar junto (beta)
 
 > **Beta, em teste e ainda incompleto.** Só no Windows, só na CharreteLive (não na live do Discord).
@@ -428,7 +443,10 @@ Quem assiste a sua live pode pedir para jogar junto, como num Parsec, mas no jog
 
 - Com a live aberta, clique no **🎮** da barra de baixo da chamada (ao lado do botão de desligar) para pedir. Quando aceitarem, aparece uma bolinha verde: clique de novo para jogar.
 - A live abre em **tela cheia** e tudo vai para o jogo, inclusive o Esc. **Alt + Esc** sai do Jogar junto.
-- **Mouse:** no modo **cursor** (o padrão), o ponteiro vai para o mesmo ponto em que você aponta na live, bom para MOBA, menus e estratégia. **Alt + M** troca para o modo **FPS**, que prende o mouse e manda só o movimento, para jogos de tiro.
+- **Mouse:** o modo aparece sempre na faixa de cima da tela cheia, e **Alt + M** troca entre eles:
+  - **Automático** (o padrão): aponta como um cursor normal e, quando o jogo esconde o cursor para mexer a câmera, passa a mandar só o movimento, sem ficar preso na borda da tela. Quando o cursor volta (menus, mapa), volta a apontar.
+  - **Câmera (FPS)**: sempre prende o mouse e manda só o movimento, para jogos de tiro.
+  - **Ponteiro**: o ponteiro vai sempre para o mesmo ponto em que você aponta na live, bom para MOBA, menus e estratégia.
 - Se você tiver um controle conectado, ele vai junto (se quem transmite liberar).
 - O **⏏** no quadro da live devolve o controle.
 
