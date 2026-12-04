@@ -8,15 +8,9 @@ O que o Charretecord tem de diferente do Discord e o histórico de tudo o que mu
 
 <p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Conheça a Cha-chan"></p>
 
-A Charrete-chan, ou só Cha-chan, é a nova cara do Charretecord: de óculos escuros, chifres e sempre na estica. Ela aparece ao lado do nome de quem usa o Charretecord e no botão com o rosto dela na barra do topo, que abre a janela dela.
+A Cha-chan é a mascote do Charretecord e um bichinho virtual: fique com ela numa call de voz pelo menos 30 minutos por dia, dê hambúrguer, cerveja e carinho, e ela fica feliz. Solta na área de trabalho, ela passeia pela tela, sobe nas suas janelas e espia por trás delas.
 
-Ela é um bichinho virtual: precisa de você numa call de voz no Charretecord pelo menos 30 minutos por dia para continuar viva. Hambúrguer enche a barriga; cerveja, carinho e brincadeiras deixam ela feliz; e ela dorme sozinha para recuperar a energia quando você não está em call. A janela dela mostra a ofensiva de dias seguidos, um diário e quantos dias faltam para as próximas skins.
-
-Solta na área de trabalho, ela anda pela tela, sobe nas suas janelas, senta na borda delas com as pernas para fora, espia por trás, come e bebe com animação e pode ser pega pelo topete e jogada longe.
-
-Com as interações com o PC ligadas e o Bloodborne (bbport) aberto, ela também tenta pegar o seu mouse, pula nas janelas para relaxar e traz bilhetes puxando uma janela do bloco de notas de fora da tela.
-
-Experimental: com a reação a eventos de tela ligada, ela percebe quando você morre no Bloodborne (bbport) e ri da sua cara.
+Dizem que, depois de 5 dias juntos, quem enche a Cha-chan de carinho descobre um segredo. 💜
 
 ## A mais que o Discord
 
@@ -53,6 +47,18 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 </table>
 
 ## Notas de atualização
+
+### 1.7.35 · Charrete FM, modificador de voz, figurinhas e Jogar junto · Atualização
+
+<sub>04/12/2026</sub>
+
+*Ouça o YouTube junto com a call, mude a sua voz para todo mundo, mande figurinhas da Cha-chan e chame os amigos para jogar no seu PC.*
+
+#### Novidades
+
+- Charrete FM: cole um link de vídeo ou playlist do YouTube e todo mundo da sala ouve junto, sem anúncios. Pausar, pular e a fila valem para todos; o volume e o mudo são só seus. O botão no painel de voz agora é a Cha-chan de fone.
+- Modificador de voz: escolha um modelo ou crie o seu, e todos na chamada ouvem o efeito na hora. Dá para importar e exportar modelos.
+- Figurinhas da Cha-chan: clique no rosto dela na barra do chat e escolha uma das 25 figurinhas, 5 delas novas (Curtindo um som, Espiando, ..., Tonta e Chocada). Todo mundo vê, até quem não usa o Charretecord.
 
 ### 1.7.34 · Jogar junto funcionando de novo, com o driver do controle incluso · Hotfix
 

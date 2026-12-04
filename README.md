@@ -440,7 +440,7 @@ Ouça músicas e vídeos do YouTube junto com a sala, todo mundo no mesmo ponto.
 
 ## Figurinhas da Cha-chan
 
-Na barra do chat, ao lado dos botões de emoji e GIF, clique no **rosto da Cha-chan** e escolha uma das 20 figurinhas. Ela vai como imagem: **todo mundo vê**, até quem não usa o Charretecord.
+Na barra do chat, ao lado dos botões de emoji e GIF, clique no **rosto da Cha-chan** e escolha uma das 25 figurinhas. Ela vai como imagem: **todo mundo vê**, até quem não usa o Charretecord.
 
 ## Modificador de voz
 
