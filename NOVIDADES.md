@@ -48,6 +48,16 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.40 · Botões do topo de volta · Atualização
+
+<sub>09/12/2026</sub>
+
+*Os botões de atualização, novidades e Cha-chan voltam ao topo da janela com a versão atual do Discord.*
+
+#### Correções
+
+- Botões de atualização, novidades e Cha-chan: voltam a aparecer no topo da janela depois da última atualização do Discord.
+
 ### 1.7.39 · Escolha da webcam · Atualização
 
 <sub>08/12/2026</sub>
