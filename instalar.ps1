@@ -1,8 +1,9 @@
-# Charretecord: instalacao pelo PowerShell, sem o aviso do SmartScreen.
+# Charretecord: instalacao pelo PowerShell.
 #
-# O aviso aparece em arquivos baixados pelo navegador, que ficam marcados como "vindos da internet".
-# Baixado aqui, o instalador nao recebe essa marca. Ele vem da ultima versao publicada no GitHub e so e
-# executado se o SHA-512 bater com o do latest.yml da mesma versao.
+# Baixa o instalador da ultima versao publicada no GitHub e so o executa se o SHA-512 bater com o do
+# latest.yml da mesma versao. O instalador nao tem assinatura de codigo paga; por isso, baixado pelo
+# navegador, o Windows mostra o aviso do SmartScreen. As versoes sao assinadas pelo Charretecord
+# (Ed25519): veja "Atualizacoes assinadas" no README.
 #
 # Uso (PowerShell):
 #   irm https://github.com/Augusto-ALN/charretecord-releases/raw/master/instalar.ps1 | iex

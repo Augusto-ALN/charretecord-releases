@@ -14,10 +14,11 @@ A voz continua sendo a do Discord. A live (tela, janela ou jogo) e a câmera vã
 - É um programa separado: não mexe no Discord instalado, e os dois podem ficar abertos ao mesmo tempo.
 - Cada live aceita até 5 espectadores (dá para mudar nas opções).
 - Só quem usa o Charretecord, com a mesma senha da sala, vê as suas lives e a sua câmera.
+- Antes de instalar, veja [Segurança, privacidade e desempenho](#17-segurança-privacidade-e-desempenho): os riscos, para onde vão os dados e quanto o app consome.
 
 ## Começar a usar em 5 passos
 
-1. **Instale.** Abra o **PowerShell** (menu Iniciar → digite *PowerShell*), cole o comando abaixo e aperte Enter. O Charretecord baixa, instala e abre sozinho, sem o aviso azul do Windows.
+1. **Instale.** Abra o **PowerShell** (menu Iniciar → digite *PowerShell*), cole o comando abaixo e aperte Enter. Ele baixa o instalador desta página de versões, confere se é o arquivo publicado e instala. O Charretecord abre sozinho no fim. Quer ler o [script](instalar.ps1) antes? Fique à vontade.
 
    ```powershell
    irm https://github.com/Augusto-ALN/charretecord-releases/raw/master/instalar.ps1 | iex
@@ -66,6 +67,7 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 14. [Problemas comuns](#14-problemas-comuns)
 15. [Todas as opções](#15-todas-as-opções)
 16. [Cha-chan](#16-cha-chan)
+17. [Segurança, privacidade e desempenho](#17-segurança-privacidade-e-desempenho)
 
 ---
 
@@ -73,13 +75,13 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 
 <img align="right" src="guia/chachan/acenando.png" width="110" alt="Cha-chan acenando">
 
-**Jeito mais fácil, sem aviso do Windows:** abra o **PowerShell** (menu Iniciar → digite *PowerShell*), cole este comando e aperte Enter:
+**Jeito mais fácil:** abra o **PowerShell** (menu Iniciar → digite *PowerShell*), cole este comando e aperte Enter:
 
 ```powershell
 irm https://github.com/Augusto-ALN/charretecord-releases/raw/master/instalar.ps1 | iex
 ```
 
-Ele baixa a última versão daqui, confere se o arquivo é o mesmo publicado e instala. O Charretecord abre sozinho no fim. Baixado assim, o Windows não mostra a tela azul do SmartScreen.
+Ele baixa a última versão daqui, confere se o SHA-512 do arquivo é o mesmo publicado e instala. O Charretecord abre sozinho no fim. O [script](instalar.ps1) é curto e dá para ler antes de rodar. Baixado assim, o Windows não mostra a tela azul do SmartScreen, que aparece para arquivos baixados pelo navegador sem assinatura de código paga; veja [Atualizações assinadas](#atualizações-assinadas).
 
 **Ou baixe manualmente** na [página de versões](https://github.com/Augusto-ALN/charretecord-releases/releases/latest) um destes arquivos:
 
@@ -93,7 +95,7 @@ Na primeira vez, aparece uma tela de boas-vindas. Clique para continuar e entre 
 No Linux, veja [Linux](#linux).
 
 > [!WARNING]
-> **Aviso de "arquivo não confiável" (só baixando pelo navegador):** o app não tem assinatura digital paga, então o Windows desconfia dele. Pelo comando acima isso não acontece.
+> **Aviso de "arquivo não confiável" (só baixando pelo navegador):** o instalador não tem assinatura de código de uma autoridade certificadora (é paga), então o Windows desconfia dele. As versões são assinadas pelo próprio Charretecord: veja [Atualizações assinadas](#atualizações-assinadas). Pelo comando acima isso não acontece.
 > - **Zip:** antes de extrair, clique nele com o botão direito → **Propriedades** → marque **Desbloquear** → **OK**.
 > - **Tela azul do SmartScreen:** clique em **Mais informações** → **Executar assim mesmo**.
 
@@ -129,7 +131,7 @@ Quer chamar alguém da call para ver as suas lives (e você as dela) sem mandar 
 4. A pessoa vê o mesmo código e clica em **Aceitar**. Pronto: ela entra na sua sala e vocês veem as lives e câmeras um do outro, sem ela ver a senha.
 
 - O convite vale **60 segundos** e só chega de quem está no seu canal de voz. Convites de outras pessoas são recusados sem aparecer.
-- O convite segue **cifrado** até a pessoa: quem observa os servidores de conexão não vê quem convidou quem, e a senha nunca sai do seu PC.
+- O convite segue **cifrado** até a pessoa, e a senha nunca sai do seu PC: o que vai é uma chave da sala, cifrada só para quem aceitou. Quem só observa os servidores de conexão não vê quem convidou quem; quem extrair a chave de dentro do app e já souber o ID do Discord de quem recebeu consegue ver o ID de quem convidou, mas nunca a chave da sala.
 - Se a janela disser que o app dela não respondeu, ela precisa estar com o Charretecord aberto e atualizado (os dois na **1.7.24 ou mais nova**).
 - **Para tirar alguém**, troque a senha: quem entrou por convite perde o acesso. Quem recebeu um convite pode sair em Configurações → Plugins → CharreteLive → **Sair desta sala**.
 
@@ -422,6 +424,100 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 **Segredinho:** a Cha-chan tem um segredinho... ela gosta muito de carinho 💜
 
 **Em breve:** skins novas para a Cha-chan, liberadas conforme o tempo de vida dela.
+
+---
+
+## 17. Segurança, privacidade e desempenho
+
+<img align="right" src="guia/chachan/sentada.png" width="110" alt="Cha-chan sentada">
+
+### Riscos antes de instalar
+
+- **Termos de Serviço:** clientes modificados violam os Termos de Serviço do Discord. O Discord pode, em tese, suspender ou banir contas que usam esse tipo de cliente. Use por sua conta e risco; se isso for um problema para você, use uma conta secundária.
+- **Acesso à conta:** o Charretecord roda a versão web do Discord dentro do próprio app, como o Vesktop. Qualquer cliente modificado roda dentro da sua sessão do Discord e, em tese, teria como agir em nome da sua conta. Por isso você precisa confiar em quem publica o app.
+- **Código-fonte:** o Charretecord é baseado no [Vesktop](https://github.com/Vencord/Vesktop) e no [Vencord](https://github.com/Vendicated/Vencord), mas **não é um projeto de código aberto hoje**: o código das partes próprias não está publicado. Ele é um projeto pessoal, feito para mim e para os meus amigos, e o código será liberado para todos quando o projeto parar de receber atualizações. Até lá, quem instala precisa confiar em quem publica.
+
+### O que o Charretecord faz com a sua conta
+
+- O login é o do próprio Discord e fica guardado na pasta de dados do app, no seu PC, como em qualquer navegador.
+- As partes próprias do Charretecord **não leem, não guardam e não enviam** o token da sua conta para lugar nenhum.
+- O Charretecord não tem servidor próprio nem coleta de dados de uso. O plugin **NoTrack** do Vencord, que vem ligado e não pode ser desligado, bloqueia a telemetria e os relatórios de erro (Sentry) do próprio Discord.
+
+### Para onde vão os dados
+
+| Para onde | O que vai | Quando |
+|---|---|---|
+| Discord | O mesmo que no Discord de sempre: mensagens, voz, chamadas | Sempre |
+| Brokers MQTT públicos: [EMQX](https://www.emqx.com/en/mqtt/public-mqtt5-broker), [HiveMQ](https://www.hivemq.com/mqtt/public-mqtt-broker/) e [Mosquitto](https://test.mosquitto.org/) (de terceiros, não do autor) | O "encontro" entre os PCs da mesma sala, **criptografado com AES-256-GCM** usando a senha da sala. Os brokers veem o seu IP e mensagens cifradas, não o conteúdo. A senha da sala nunca sai do seu PC | Com o app aberto |
+| Brokers MQTT públicos, canal de presença | Um código curto de 5 caracteres que é compartilhado por cerca de mil contas do Discord, para o ícone de "usa o Charretecord" aparecer. Ele diz que alguém daquele grupo de contas usa o app, nunca quem. Não leva senha nem ID (os brokers, como qualquer servidor, veem o IP de quem conecta). Fica guardado nos brokers como mensagem retida, é renovado a cada 6 horas e os apps ignoram anúncios com mais de 30 dias | Com o app aberto |
+| Cloudflare (`cloudflare.com/cdn-cgi/trace`) | Nada além da própria conexão: só lê a hora certa da internet, para as mensagens da sala valerem por poucos minutos | Ao aplicar a senha da sala |
+| Servidores STUN do Google e da Cloudflare | O seu IP, para descobrir o caminho da conexão direta (como em qualquer chamada de vídeo pelo navegador) | Ao transmitir ou assistir |
+| Os PCs dos amigos da mesma sala | A live, a câmera e o seu IP (a conexão é direta, de PC para PC, criptografada pelo WebRTC) | Só ao transmitir ou assistir |
+| Servidor TURN | Nada: vem desligado. Só é usado se você mesmo configurar um | Nunca, por padrão |
+| GitHub | Procura e baixa atualizações desta página de versões | A cada 30 minutos |
+| YouTube | Os vídeos que você escolher tocar | Só ao usar a Charrete FM |
+
+As configurações (senha da sala, opções, estado da Cha-chan) ficam só no seu PC.
+
+### Permissões e por que existem
+
+| O que | Para que | Quando |
+|---|---|---|
+| Atalhos globais do teclado e do mouse | Os atalhos funcionarem com outro programa em foco, como no Discord. O app só recebe as teclas que fazem parte de algum atalho cadastrado (com o atalho padrão da live, Ctrl+Shift+F9, só essas três); as outras nem saem do ajudante | Com algum atalho cadastrado |
+| Lista de janelas abertas | Detectar jogos para o seletor de live, e a Cha-chan andar por cima das janelas | Em call, ou com a Cha-chan solta |
+| Leitura da tela | Só a **Reação a eventos de tela** da Cha-chan, que vem **desligada**. Lê a janela do jogo em baixa resolução, na hora; nada é salvo nem enviado | Só ligada por você, com o processo do Bloodborne aberto e a janela dele em primeiro plano. Sem o jogo aberto, nem a janela em foco é consultada |
+| Prioridade da placa de vídeo e do processo | A live não travar com um jogo pesado aberto | Só durante a live; volta ao normal no fim |
+| Modo eficiência do Windows | O Windows não cortar a sua voz quando um jogo cobre a janela | Só em call; volta ao normal no fim |
+| Administrador | Opcional: só para atalhos dentro de jogos que rodam como administrador, e para instalar o driver de controle do Jogar junto (uma vez) | Só se você pedir |
+| Janela sempre na frente | Só a Cha-chan, quando você solta ela na área de trabalho | Até você guardar |
+
+### Atualizações assinadas
+
+Desde a 1.7.7, cada versão publicada vem com o arquivo `Charretecord-Assinatura-x.y.z.json`, que lista o SHA-512 de cada arquivo, e a assinatura dele (`.json.sig`, Ed25519). O app só instala uma atualização se a assinatura bater com a chave pública que vem embutida nele. A chave privada fica só no PC de quem publica, fora do GitHub, então quem tomasse esta página ou a conta do GitHub não conseguiria publicar uma atualização que o app aceitasse.
+
+Chave pública do Charretecord:
+
+```
+-----BEGIN PUBLIC KEY-----
+MCowBQYDK2VwAyEA8C4YczDFNU9qPLlXMn3v3TFUshvN9F3/f4tsCRrrdfw=
+-----END PUBLIC KEY-----
+```
+
+Para conferir uma versão à mão, baixe da página da versão o `Charretecord-Assinatura-x.y.z.json` e o `.json.sig`, salve a chave acima como `charretecord.pem` na mesma pasta e rode no **Git Bash** (vem com o [Git para Windows](https://git-scm.com/download/win)) ou num terminal do Linux:
+
+```bash
+base64 -d Charretecord-Assinatura-1.7.38.json.sig > assinatura.bin
+openssl pkeyutl -verify -pubin -inkey charretecord.pem -rawin -in Charretecord-Assinatura-1.7.38.json -sigfile assinatura.bin
+```
+
+Tem que aparecer `Signature Verified Successfully`.
+
+Depois, confira o SHA-512 do arquivo baixado com o que está no `.json` (no PowerShell: `Get-FileHash -Algorithm SHA512 .\Charretecord-Setup-1.7.38.exe`).
+
+**Sobre o aviso do Windows:** o instalador não tem a assinatura de código de uma autoridade certificadora. Os certificados aceitos pelo SmartScreen são pagos, e as opções gratuitas existentes são só para projetos de código aberto aprovados; o Charretecord não gera dinheiro, então não tem esse certificado. Por isso o Windows avisa ao abrir um arquivo baixado pelo navegador. O comando `irm ... | iex` do [Instalar](#1-instalar) baixa o instalador direto da página de versões, confere o SHA-512 com o publicado e instala; ele não evita nenhuma verificação de vírus do Windows. Se preferir, leia o [script](instalar.ps1) antes de rodar, ou baixe pelo navegador.
+
+### Desempenho
+
+Medido no mesmo PC (Windows 11), com a mesma conta do Discord, o Charretecord 1.7.37 e o Discord oficial (1.0.9271) abertos lado a lado. A medida soma **todos** os processos de cada app (a coluna "Memória" do Gerenciador de Tarefas, com o grupo do app expandido), com a janela aberta e o app já assentado, em três rodadas de 30 segundos:
+
+| Cenário | Charretecord | Discord oficial |
+|---|---|---|
+| Parado | ~580 MB, ~0,2% do processador | ~735 MB, ~0,1% do processador |
+| Em call | ~720 MB, ~0,8% do processador | ~820 MB, ~0,4% do processador |
+| Transmitindo em 1080p 60 FPS | ~840 MB, ~9% do processador | não dá para medir no Brasil* |
+| Assistindo uma live em 1080p 60 FPS | ~780 MB, ~5% do processador | não dá para medir no Brasil* |
+
+\* Desde agosto de 2026, o próprio Discord desliga a câmera e o compartilhamento de tela para contas no Brasil, por ordem da ANPD. Depois da liminar de dezembro, ele religou esses recursos no app oficial para contas com idade confirmada, mas nos clientes web (como o Vencord, o Vesktop e o Charretecord) o vídeo do Discord continua desligado pelo servidor dele. Por isso, não deu para medir o Discord com alguém assistindo. As lives do Charretecord são da Charrete Live, medidas na 1.7.38 com o mesmo método.
+
+Para saber quanto disso é do Charretecord, o mesmo app foi medido com os recursos do Charretecord desligados (só o Discord web e a base Vesktop): os recursos do Charretecord somam uns **30 MB**; o resto é o próprio Discord rodando no Electron.
+
+A soma dos processos varia com quantos servidores e canais você tem e com o que está aberto. No Gerenciador de Tarefas, expanda o grupo do app para ver todos os processos: olhar só uma linha mostra um número menor do que o total.
+
+Na live, o que mais pesa é codificar o vídeo (transmitindo) ou decodificar (assistindo), feito pela placa de vídeo quando ela suporta. A soma do que as suas lives mandam fica em até 10 Mbps (ajustável em **Upload máximo das lives**).
+
+### Reportar um problema de segurança
+
+Veja a [política de segurança](SECURITY.md).
 
 ---
 

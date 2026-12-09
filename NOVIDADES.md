@@ -48,6 +48,55 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.39 · Escolha da webcam · Atualização
+
+<sub>08/12/2026</sub>
+
+*A câmera do Charrete Live pergunta qual webcam usar, e a escolha também fica nas configurações.*
+
+#### Segurança
+
+- Reação a eventos de tela da Cha-chan: a janela só é lida com o processo do Bloodborne aberto e em primeiro plano. Uma janela qualquer com "Bloodborne" no título não conta.
+- Mensagens defeituosas dos servidores de sinalização são ignoradas sem afetar o app.
+
+#### Novidades
+
+- Escolha da webcam: com mais de uma webcam, a câmera do Charrete Live pergunta qual ligar (a última usada vem marcada). A webcam também pode ser escolhida em Configurações → Plugins → CharreteLive → Câmera.
+
+#### Melhorias
+
+- Câmera e live do Discord: no Brasil, o próprio Discord desligou a câmera e o compartilhamento de tela por ordem da ANPD. A câmera e a live do Charrete Live não dependem disso e continuam funcionando.
+
+### 1.7.38 · Opções de áudio do Discord do PC · Atualização
+
+<sub>07/12/2026</sub>
+
+*Três opções de áudio do Discord do PC que não apareciam no Charretecord agora estão em Configurações → Voz e vídeo.*
+
+#### Novidades
+
+- Atenuação: abaixa o volume dos outros apps (música, jogo, vídeo) enquanto alguém fala na chamada, ou enquanto você fala. Fica em Voz e vídeo → Mostrar Configurações de Voz Avançadas → Atenuação geral (no Linux, precisa do pactl, que vem com o PulseAudio ou o PipeWire).
+- Ajustar automaticamente a sensibilidade de entrada: o Charretecord acompanha o ruído do seu ambiente e só transmite a sua voz, sem precisar arrastar o controle de sensibilidade.
+- Atenuação da transmissão: abaixa o som das lives (do Discord e da Charrete Live) enquanto as pessoas falam na chamada. Fica em Voz e vídeo → Mostrar Configurações Avançadas da Transmissão.
+
+### 1.7.37 · Ajudantes mais leves e lives mais rápidas · Atualização
+
+<sub>06/12/2026</sub>
+
+*As partes do Charretecord que conversam com o Windows agora rodam num programa próprio, bem mais leve, e as lives chegam mais rápido para quem assiste.*
+
+> **Aviso:** Esta versão muda por dentro várias partes do Charretecord no Windows: detecção de jogos, atalhos globais, Jogar junto, reações da Cha-chan e prioridade da live. Tudo foi testado, mas se algo parar de funcionar, abra uma issue no GitHub ou contate o desenvolvedor.
+
+#### Melhorias
+
+- Lives: a imagem de quem você assiste aparece com menos atraso, porque o Charretecord espera só o mínimo antes de mostrar cada quadro. Se a live de alguém engasgar numa internet instável, desligue "Lives com atraso mínimo" nas configurações.
+- Windows: detecção de jogos, atalhos globais, Jogar junto, reações da Cha-chan, prioridade da live e liberação de memória com o app minimizado agora rodam num programa próprio do Charretecord. Cada um usa uns 2 MB de memória e abre na hora.
+- Atalhos globais em jogos como administrador: quem já tinha ativado continua igual; ativando de novo, passa a usar o programa novo.
+
+#### Correções
+
+- Android: as lives, a Cha-chan e os outros recursos do Charretecord voltam a ligar no app de Android.
+
 ### 1.7.36 · Live expandida acompanha o tamanho da janela · Hotfix
 
 <sub>04/12/2026</sub>
