@@ -135,6 +135,18 @@ Quer chamar alguém da call para ver as suas lives (e você as dela) sem mandar 
 - Se a janela disser que o app dela não respondeu, ela precisa estar com o Charretecord aberto e atualizado (os dois na **1.7.24 ou mais nova**).
 - **Para tirar alguém**, troque a senha: quem entrou por convite perde o acesso. Quem recebeu um convite pode sair em Configurações → Plugins → CharreteLive → **Sair desta sala**.
 
+### Link de convite
+
+Para chamar alguém que não está na call, ou deixar o convite fixado num canal:
+
+1. Em Configurações → Plugins → CharreteLive, junto da senha da sala, clique em **Copiar link de convite**.
+2. Mande o link no privado ou fixe num canal. Para quem tem o Charretecord, ele aparece como um convite de servidor: é só clicar em **Entrar**. Para quem ainda não tem, o link abre o site para baixar.
+
+- Se a pessoa já está em outra sala, o app pergunta antes de trocar.
+- O link leva uma **chave da sala**, não a senha. Como ele vai numa mensagem, **quem vê a mensagem consegue entrar**: num canal, todo mundo do canal. O Discord também recebe o link, como qualquer mensagem. Para não passar a chave por mensagem, use o convite pela call, acima.
+- O link não expira. **Para cancelar**, troque a senha da sala.
+- Só quem tem a senha, ou recebeu permissão para convidar, consegue copiar o link. Quem for entrar precisa da versão **1.7.41 ou mais nova**.
+
 ## 4. A linha Charrete Live
 
 Quando você entra num canal de voz, aparece a linha **Charrete Live** no painel "Voz conectada", logo acima dos botões de câmera e de transmitir:
@@ -397,6 +409,7 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 - **Energia e sono:** ela cansa ao longo do dia e recupera dormindo. Quando você não está em call e ela está guardada, ela dorme sozinha, e acorda quando você entra numa call ou solta ela na área de trabalho. O tempo com o Charretecord fechado também conta como sono. Dá para pôr para dormir e acordar (acordar cedo demais deixa ela de mau humor). Se a energia acabar, ela dorme sozinha. Dormindo, ela não come nem brinca.
 - **Ofensiva:** quantos dias seguidos você cumpriu os 30 minutos de call, e o seu recorde. A janela dela também mostra quantos dias faltam para a próxima skin (7, 30, 100 e 365 dias de vida) e um **diário** com o que ela fez.
 - O botão dela na barra do topo ganha um aviso quando ela está com fome, carente ou quando ainda faltam minutos no dia (a partir das 20h).
+- **Não quer a Cha-chan?** Clique em **Desativar a Cha-chan** na janela dela, ou desligue em Configurações → Plugins → CharreteLive. Ela some do topo e da área de trabalho, e o tempo dela fica parado até você religar por lá.
 
 <img align="right" src="guia/chachan/sentada.png" width="130" alt="Cha-chan sentada na borda de uma janela">
 
@@ -447,7 +460,7 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 
 | Para onde | O que vai | Quando |
 |---|---|---|
-| Discord | O mesmo que no Discord de sempre: mensagens, voz, chamadas | Sempre |
+| Discord | O mesmo que no Discord de sempre: mensagens, voz, chamadas. Se você mandar um [link de convite](#link-de-convite) numa mensagem, a chave da sala vai nela | Sempre |
 | Brokers MQTT públicos: [EMQX](https://www.emqx.com/en/mqtt/public-mqtt5-broker), [HiveMQ](https://www.hivemq.com/mqtt/public-mqtt-broker/) e [Mosquitto](https://test.mosquitto.org/) (de terceiros, não do autor) | O "encontro" entre os PCs da mesma sala, **criptografado com AES-256-GCM** usando a senha da sala. Os brokers veem o seu IP e mensagens cifradas, não o conteúdo. A senha da sala nunca sai do seu PC | Com o app aberto |
 | Brokers MQTT públicos, canal de presença | Um código curto de 5 caracteres que é compartilhado por cerca de mil contas do Discord, para o ícone de "usa o Charretecord" aparecer. Ele diz que alguém daquele grupo de contas usa o app, nunca quem. Não leva senha nem ID (os brokers, como qualquer servidor, veem o IP de quem conecta). Fica guardado nos brokers como mensagem retida, é renovado a cada 6 horas e os apps ignoram anúncios com mais de 30 dias | Com o app aberto |
 | Cloudflare (`cloudflare.com/cdn-cgi/trace`) | Nada além da própria conexão: só lê a hora certa da internet, para as mensagens da sala valerem por poucos minutos | Ao aplicar a senha da sala |
@@ -455,7 +468,8 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 | Os PCs dos amigos da mesma sala | A live, a câmera e o seu IP (a conexão é direta, de PC para PC, criptografada pelo WebRTC) | Só ao transmitir ou assistir |
 | Servidor TURN | Nada: vem desligado. Só é usado se você mesmo configurar um | Nunca, por padrão |
 | GitHub | Procura e baixa atualizações desta página de versões | A cada 30 minutos |
-| YouTube | Os vídeos que você escolher tocar | Só ao usar a Charrete FM |
+| YouTube | Os vídeos tocados na Charrete FM | Só ao usar a Charrete FM |
+| [radio-browser.info](https://www.radio-browser.info) e o servidor da rádio | Qual rádio está tocando e o seu IP, como ao abrir a rádio no navegador | Só com uma rádio na Charrete FM |
 
 As configurações (senha da sala, opções, estado da Cha-chan) ficam só no seu PC.
 
@@ -525,15 +539,16 @@ Veja a [política de segurança](SECURITY.md).
 
 > Só no PC.
 
-Ouça músicas e vídeos do YouTube junto com a sala, todo mundo no mesmo ponto. Na chamada, clique no **📻** do painel de voz (ao lado do modificador de voz).
+Ouça músicas e vídeos do YouTube junto com a sala, todo mundo no mesmo ponto, ou rádios ao vivo. Na chamada, clique no **📻** do painel de voz (ao lado do modificador de voz).
 
 - Cole um link do YouTube e clique em **Tocar agora**, ou em **Pôr na fila** se já tiver algo tocando.
 - **Playlists:** cole o link de uma playlist (pública ou não listada) e ela entra inteira na fila, até 100 vídeos. Se o link for de um vídeo dentro da playlist, começa por ele. Os mixes automáticos do YouTube não entram.
+- **Rádios:** cole o link de uma estação do [radio-browser.info](https://www.radio-browser.info), ou o endereço do stream cadastrado lá, e a sala ouve ao vivo. Só tocam rádios com endereço `https`, e todos precisam da versão 1.7.41 ou mais nova.
 - **Sem anúncios:** a Charrete FM bloqueia os anúncios do YouTube (pelo plugin BetterYouTubeEmbeds, que ela liga sozinha).
 - Quem está na sala ouve junto: com **Onde as lives aparecem** em *Mesmo canal de voz*, são as pessoas do seu canal; em *Sempre*, todos com a mesma senha.
 - **Pausar, pular, parar, a barra de tempo e a fila valem para todos.**
 - **O volume e o mudo são só seus**: o controle fica no topo do painel. Mutar não para a música dos outros, e ao desmutar você volta no ponto certo.
-- Cada PC toca direto do YouTube: a música não gasta a internet de quem colocou.
+- Cada PC toca direto do YouTube ou da rádio: a música não gasta a internet de quem colocou.
 - Muitos vídeos que o dono bloqueia fora do YouTube voltam a tocar sozinhos em alguns segundos. Se não voltar, a Charrete FM avisa e pula para o próximo.
 
 ## Figurinhas da Cha-chan

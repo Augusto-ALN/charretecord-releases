@@ -48,6 +48,22 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.41 · Rádios na Charrete FM · Atualização
+
+<sub>15/12/2026</sub>
+
+*Rádios do radio-browser.info na Charrete FM, opção para desativar a Cha-chan, link de convite para a sala e abertura melhor no Linux com Wayland.*
+
+#### Novidades
+
+- Rádios na Charrete FM: cole o link de uma estação do radio-browser.info, ou o endereço do stream cadastrado lá, e a sala ouve junto, ao vivo.
+- Desativar a Cha-chan: pela janela dela ou em Configurações → Plugins → CharreteLive. O tempo dela fica parado até você reativar.
+- Link de convite: copie em Configurações → Plugins → CharreteLive e mande no privado ou fixe num canal. No chat ele vira um cartão com o botão Entrar, como um convite de servidor, e quem tem o Charretecord entra na sua sala sem ver a senha. Para cancelar os links enviados, troque a senha da sala.
+
+#### Melhorias
+
+- Linux com Wayland: o app inteiro abre pelo XWayland, o que melhora a abertura em sessões como a do Hyprland.
+
 ### 1.7.40 · Botões do topo de volta · Atualização
 
 <sub>09/12/2026</sub>
