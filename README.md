@@ -46,7 +46,7 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 - [Começar a usar em 5 passos](#começar-a-usar-em-5-passos)
 - [Linux](#linux) (experimental)
 - [Android](#android) (experimental)
-- [Charrete FM](#charrete-fm) (ouvir o YouTube junto)
+- [Charrete FM](#charrete-fm) (ouvir YouTube, Spotify e rádios junto)
 - [Figurinhas da Cha-chan](#figurinhas-da-cha-chan)
 - [Modificador de voz](#modificador-de-voz)
 - [Jogar junto](#jogar-junto-beta) (beta)
@@ -468,7 +468,8 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 | Os PCs dos amigos da mesma sala | A live, a câmera e o seu IP (a conexão é direta, de PC para PC, criptografada pelo WebRTC) | Só ao transmitir ou assistir |
 | Servidor TURN | Nada: vem desligado. Só é usado se você mesmo configurar um | Nunca, por padrão |
 | GitHub | Procura e baixa atualizações desta página de versões | A cada 30 minutos |
-| YouTube | Os vídeos tocados na Charrete FM | Só ao usar a Charrete FM |
+| YouTube | Os vídeos tocados na Charrete FM e, com um link do Spotify, a busca pelo nome das músicas dele | Só ao usar a Charrete FM |
+| Spotify | O link colado e o seu IP, para ler a lista de músicas na página pública. Sem login e sem a sua conta | Só no PC de quem cola um link do Spotify na Charrete FM |
 | [radio-browser.info](https://www.radio-browser.info) e o servidor da rádio | Qual rádio está tocando e o seu IP, como ao abrir a rádio no navegador | Só com uma rádio na Charrete FM |
 
 As configurações (senha da sala, opções, estado da Cha-chan) ficam só no seu PC.
@@ -539,14 +540,16 @@ Veja a [política de segurança](SECURITY.md).
 
 > Só no PC.
 
-Ouça músicas e vídeos do YouTube junto com a sala, todo mundo no mesmo ponto, ou rádios ao vivo. Na chamada, clique no **📻** do painel de voz (ao lado do modificador de voz).
+Ouça músicas e vídeos do YouTube, links do Spotify ou rádios ao vivo junto com a sala, todo mundo no mesmo ponto. Na chamada, clique no **📻** do painel de voz (ao lado do modificador de voz).
 
 - Cole um link do YouTube e clique em **Tocar agora**, ou em **Pôr na fila** se já tiver algo tocando.
 - **Playlists:** cole o link de uma playlist (pública ou não listada) e ela entra inteira na fila, até 100 vídeos. Se o link for de um vídeo dentro da playlist, começa por ele. Os mixes automáticos do YouTube não entram.
 - **Rádios:** cole o link de uma estação do [radio-browser.info](https://www.radio-browser.info), ou o endereço do stream cadastrado lá, e a sala ouve ao vivo. Só tocam rádios com endereço `https`, e todos precisam da versão 1.7.41 ou mais nova.
+- **Spotify:** cole o link de uma música, álbum ou playlist pública, sem login. O Charretecord lê a lista (até 100 músicas) e toca o vídeo de cada uma no YouTube, escolhido pelo nome e pela duração; de vez em quando pode vir outra versão da música.
+- **Repetir:** **🔁 1** repete a música atual e **🔁 Tudo** repete a playlist inteira. Funciona melhor com todos na versão 1.7.43 ou mais nova.
 - **Sem anúncios:** a Charrete FM bloqueia os anúncios do YouTube (pelo plugin BetterYouTubeEmbeds, que ela liga sozinha).
 - Quem está na sala ouve junto: com **Onde as lives aparecem** em *Mesmo canal de voz*, são as pessoas do seu canal; em *Sempre*, todos com a mesma senha.
-- **Pausar, pular, parar, a barra de tempo e a fila valem para todos.**
+- **Pausar, pular, parar, repetir, a barra de tempo e a fila valem para todos.**
 - **O volume e o mudo são só seus**: o controle fica no topo do painel. Mutar não para a música dos outros, e ao desmutar você volta no ponto certo.
 - Cada PC toca direto do YouTube ou da rádio: a música não gasta a internet de quem colocou.
 - Muitos vídeos que o dono bloqueia fora do YouTube voltam a tocar sozinhos em alguns segundos. Se não voltar, a Charrete FM avisa e pula para o próximo.

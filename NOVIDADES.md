@@ -48,6 +48,22 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.43 · Spotify e repetição na Charrete FM · Atualização
+
+<sub>16/12/2026</sub>
+
+*Links do Spotify na Charrete FM, sem login, e botões para repetir a música ou a playlist inteira.*
+
+#### Novidades
+
+- Spotify na Charrete FM: cole o link de uma música, álbum ou playlist pública e a sala ouve junto, sem login. Cada música toca pelo vídeo dela no YouTube, com até 100 por playlist.
+- Repetir na Charrete FM: 🔁 1 repete a música atual e 🔁 Tudo repete a playlist inteira. Vale para todos da sala.
+
+#### Melhorias
+
+- Bloqueio de anúncios da Charrete FM atualizado para o player atual do YouTube.
+- Volume da Charrete FM: ajuste mais fino nos volumes baixos, e no zero ela fica em silêncio. Na mesma posição do controle, a música toca mais baixa do que antes.
+
 ### 1.7.42 · Login direto ao abrir · Hotfix
 
 <sub>16/12/2026</sub>
