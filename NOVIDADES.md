@@ -48,6 +48,17 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.42 · Login direto ao abrir · Hotfix
+
+<sub>16/12/2026</sub>
+
+*O Charretecord abre direto na tela de login, mesmo com outro Discord aberto no PC.*
+
+#### Melhorias
+
+- Login: ao abrir sem uma conta conectada, o Charretecord vai direto para a tela de login, mesmo com outro Discord aberto no PC.
+- Linux: o Charretecord se identifica para o sistema com o próprio nome nos pacotes .deb e .pacman.
+
 ### 1.7.41 · Rádios na Charrete FM · Atualização
 
 <sub>15/12/2026</sub>
