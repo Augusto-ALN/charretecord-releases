@@ -48,6 +48,17 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.44 · PokeCâmbio · Atualização
+
+<sub>20/12/2026</sub>
+
+*A cotação de cada moeda vira um pokémon. Consulte para dar dicas aos amigos ou encare o desafio da Cha-chan.*
+
+#### Novidades
+
+- PokeCâmbio: pelo botão novo no topo, cada moeda do mundo vira um pokémon pela cotação em reais (R$ 5,68 → nº 568). Abre numa janela própria, com as 158 moedas e as dicas prontas para copiar, também todas juntas com spoiler do Discord.
+- Desafio da Cha-chan: ela sorteia uma moeda e você adivinha o pokémon, com sugestões ao digitar. Número, inicial, tipos e estágio vêm de graça; as outras dicas custam pontos. Acertar conta como brincar com ela.
+
 ### 1.7.43 · Spotify e repetição na Charrete FM · Atualização
 
 <sub>16/12/2026</sub>

@@ -50,6 +50,7 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 - [Figurinhas da Cha-chan](#figurinhas-da-cha-chan)
 - [Modificador de voz](#modificador-de-voz)
 - [Jogar junto](#jogar-junto-beta) (beta)
+- [PokeCâmbio](#pokecâmbio) (a cotação das moedas vira pokémon)
 
 1. [Instalar](#1-instalar)
 2. [Configurar a sala](#2-configurar-a-sala)
@@ -471,6 +472,7 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 | YouTube | Os vídeos tocados na Charrete FM e, com um link do Spotify, a busca pelo nome das músicas dele | Só ao usar a Charrete FM |
 | Spotify | O link colado e o seu IP, para ler a lista de músicas na página pública. Sem login e sem a sua conta | Só no PC de quem cola um link do Spotify na Charrete FM |
 | [radio-browser.info](https://www.radio-browser.info) e o servidor da rádio | Qual rádio está tocando e o seu IP, como ao abrir a rádio no navegador | Só com uma rádio na Charrete FM |
+| API do PokeCâmbio (`pokecambio.lyanjc.workers.dev`, de terceiros, não do autor) e GitHub (imagens dos pokémon, da [PokeAPI](https://pokeapi.co)) | Só o seu IP, como ao abrir um site: as cotações e os pokémon são consultados sem login e sem nada da sua conta | Só com a janela do PokeCâmbio aberta |
 
 As configurações (senha da sala, opções, estado da Cha-chan) ficam só no seu PC.
 
@@ -553,6 +555,17 @@ Ouça músicas e vídeos do YouTube, links do Spotify ou rádios ao vivo junto c
 - **O volume e o mudo são só seus**: o controle fica no topo do painel. Mutar não para a música dos outros, e ao desmutar você volta no ponto certo.
 - Cada PC toca direto do YouTube ou da rádio: a música não gasta a internet de quem colocou.
 - Muitos vídeos que o dono bloqueia fora do YouTube voltam a tocar sozinhos em alguns segundos. Se não voltar, a Charrete FM avisa e pula para o próximo.
+
+## PokeCâmbio
+
+> Só no PC.
+
+A cotação de cada moeda do mundo em reais vira um número da Pokédex: 1 dólar = R$ 5,68 → **568**, o pokémon do dia do dólar. Clique no ícone da Cha-chan com a pokébola, no topo do Discord, e o PokeCâmbio abre numa janela própria.
+
+- **Consultar:** as 158 moedas, com o pokémon de cada uma. Veja o pokémon e passe dicas para os amigos adivinharem: inicial, tipos, estágio, textos da Pokédex e linha evolutiva, com os nomes escondidos. Dá para copiar cada dica ou todas juntas, já com spoiler do Discord.
+- **Desafio da Cha-chan:** ela sorteia uma moeda e você adivinha o pokémon. Número, inicial, tipos e estágio vêm de graça; cada dica a mais custa 15 pontos. Ao digitar, aparecem os pokémon com aquelas letras.
+- Acertar conta como **brincar** com a Cha-chan, e o placar (pontos, acertos e sequência) fica guardado no seu PC.
+- As cotações são atualizadas uma vez por dia, então o pokémon de cada moeda muda no máximo uma vez por dia.
 
 ## Figurinhas da Cha-chan
 
