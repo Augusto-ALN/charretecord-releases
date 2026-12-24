@@ -437,6 +437,10 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 
 **Segredinho:** a Cha-chan tem um segredinho... ela gosta muito de carinho 💜
 
+**Skins:** na janela dela, escolha a roupa da Cha-chan. A primeira é a de **Natal**, e vale também na área de trabalho.
+
+**Tema de Natal (PC):** nos dias 24 e 25 de dezembro o Charretecord se enfeita com luzes, neve e uma paisagem. Dá para desligar na notificação de feliz Natal ou em Configurações → Plugins → CharreteLive.
+
 **Em breve:** skins novas para a Cha-chan, liberadas conforme o tempo de vida dela.
 
 ---

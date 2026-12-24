@@ -8,7 +8,7 @@ O que o Charretecord tem de diferente do Discord e o histórico de tudo o que mu
 
 <p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Conheça a Cha-chan"></p>
 
-A Cha-chan é a mascote do Charretecord e um bichinho virtual: fique com ela numa call de voz pelo menos 30 minutos por dia, dê hambúrguer, cerveja e carinho, e ela fica feliz. Solta na área de trabalho, ela passeia pela tela, sobe nas suas janelas e espia por trás delas.
+A Cha-chan é a mascote do Charretecord e um bichinho virtual: fique com ela numa call de voz pelo menos 30 minutos por dia, dê hambúrguer, cerveja e carinho, e ela fica feliz. Solta na área de trabalho, ela passeia pela tela, sobe nas suas janelas e espia por trás delas. Na janela dela você também escolhe a roupa: a skin de Natal já está lá.
 
 Dizem que, depois de 5 dias juntos, quem enche a Cha-chan de carinho descobre um segredo. 💜
 
@@ -47,6 +47,21 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 </table>
 
 ## Notas de atualização
+
+### 1.7.45 · Natal no Charretecord · Atualização
+
+<sub>24/12/2026</sub>
+
+*A Cha-chan ganhou skins, começando pela de Natal, e o Charretecord se enfeita nos dias 24 e 25 de dezembro.*
+
+#### Novidades
+
+- Skins da Cha-chan: escolha a roupa dela na janela da Cha-chan. A primeira é a de Natal, com gorro e luvas, e vale também para o passeio na área de trabalho.
+- Tema de Natal no PC: luzes no topo, neve caindo na lateral e uma paisagem no pé da lista de canais. Aparece sozinho nos dias 24 e 25 de dezembro e dá para desligar na notificação de feliz Natal ou nas opções do CharreteLive.
+
+#### Melhorias
+
+- Artes da Cha-chan redesenhadas, mais limpas, e animações com luz e sombra iguais do primeiro ao último quadro.
 
 ### 1.7.44 · PokeCâmbio · Atualização
 
