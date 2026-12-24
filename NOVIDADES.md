@@ -8,7 +8,7 @@ O que o Charretecord tem de diferente do Discord e o histórico de tudo o que mu
 
 <p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Conheça a Cha-chan"></p>
 
-A Cha-chan é a mascote do Charretecord e um bichinho virtual: fique com ela numa call de voz pelo menos 30 minutos por dia, dê hambúrguer, cerveja e carinho, e ela fica feliz. Solta na área de trabalho, ela passeia pela tela, sobe nas suas janelas e espia por trás delas. Na janela dela você também escolhe a roupa: a skin de Natal já está lá.
+A Cha-chan é a mascote do Charretecord e um bichinho virtual: fique com ela numa call de voz pelo menos 30 minutos por dia, dê hambúrguer, cerveja e carinho, e ela fica feliz. Solta na área de trabalho, ela passeia pela tela, sobe nas suas janelas e espia por trás delas. Na janela dela você também escolhe a roupa: nos dias 24 e 25 de dezembro, tem a skin de Natal.
 
 Dizem que, depois de 5 dias juntos, quem enche a Cha-chan de carinho descobre um segredo. 💜
 
@@ -47,6 +47,16 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 </table>
 
 ## Notas de atualização
+
+### 1.7.46 · Carinho na Cha-chan sem interrupção · Hotfix
+
+<sub>24/12/2026</sub>
+
+*Clicar várias vezes na Cha-chan na área de trabalho agora só faz carinho.*
+
+#### Melhorias
+
+- Cha-chan na área de trabalho: cliques seguidos nela contam só como carinho, sem abrir a janela dela. Para abrir a janela, use o botão direito nela ou o botão com o rosto dela na barra do topo.
 
 ### 1.7.45 · Natal no Charretecord · Atualização
 
