@@ -8,7 +8,7 @@ O que o Charretecord tem de diferente do Discord e o histórico de tudo o que mu
 
 <p align="center"><img src="guia/chachan/apresentacao.png" width="260" alt="Conheça a Cha-chan"></p>
 
-A Cha-chan é a mascote do Charretecord e um bichinho virtual: fique com ela numa call de voz pelo menos 30 minutos por dia, dê hambúrguer, cerveja e carinho, e ela fica feliz. Solta na área de trabalho, ela passeia pela tela, sobe nas suas janelas e espia por trás delas. Na janela dela você também escolhe a roupa: nos dias 24 e 25 de dezembro, tem a skin de Natal.
+A Cha-chan é a mascote do Charretecord e um bichinho virtual: fique com ela numa call de voz pelo menos 30 minutos por dia, dê hambúrguer, cerveja e carinho, e ela fica feliz. Solta na área de trabalho, ela passeia pela tela, sobe nas suas janelas e espia por trás delas. Na janela dela você também escolhe a roupa: nos dias 24 e 25 de dezembro, tem a skin de Natal. E na sala de jogos ela é a dealer do poker.
 
 Dizem que, depois de 5 dias juntos, quem enche a Cha-chan de carinho descobre um segredo. 💜
 
@@ -47,6 +47,25 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 </table>
 
 ## Notas de atualização
+
+### 1.7.47 · Sala de jogos da Cha-chan · Atualização
+
+<sub>24/12/2026</sub>
+
+*Poker com os amigos da chamada e a Cha-chan de dealer, com aula para quem nunca jogou e treino contra ela.*
+
+#### Novidades
+
+- Sala de jogos da Cha-chan: um botão no topo reúne o poker, que é novo, e o PokeCâmbio. Só no PC.
+- Poker da Cha-chan: Texas Hold'em de 2 a 9 pessoas da mesma sala do Charrete Live, com as cartas de cada um criptografadas. Ela distribui e vira as cartas, e o jogo mostra o nome da sua mão, a chance de ganhar e se vale a pena pagar. Todos na mesa precisam desta versão.
+- Nunca jogou poker? A Cha-chan ensina numa mão guiada, passo a passo, e a ordem das mãos fica sempre à vista.
+- Treino contra a Cha-chan: uma partida só sua, com fichas de mentirinha. Não gasta moedas nem precisa de chamada.
+- Moedas do poker: 5.000 grátis por dia para jogar, e o que você lucrar na mesa fica guardado. São só da brincadeira: não valem dinheiro e não podem ser compradas.
+- Gorjeta para a dealer: ganhou a mão? Dá para agradecer a Cha-chan. Se a gorjeta for boa, ela retribui com carinho. 💜
+
+#### Melhorias
+
+- O PokeCâmbio agora abre pela sala de jogos, no mesmo lugar do topo.
 
 ### 1.7.46 · Carinho na Cha-chan sem interrupção · Hotfix
 

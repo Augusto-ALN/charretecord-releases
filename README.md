@@ -50,6 +50,7 @@ Pronto! As atualizações chegam sozinhas pelo app (botão **⟳** na barra do t
 - [Figurinhas da Cha-chan](#figurinhas-da-cha-chan)
 - [Modificador de voz](#modificador-de-voz)
 - [Jogar junto](#jogar-junto-beta) (beta)
+- [Sala de jogos da Cha-chan](#sala-de-jogos-da-cha-chan) (poker com os amigos)
 - [PokeCâmbio](#pokecâmbio) (a cotação das moedas vira pokémon)
 
 1. [Instalar](#1-instalar)
@@ -466,7 +467,7 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 | Para onde | O que vai | Quando |
 |---|---|---|
 | Discord | O mesmo que no Discord de sempre: mensagens, voz, chamadas. Se você mandar um [link de convite](#link-de-convite) numa mensagem, a chave da sala vai nela | Sempre |
-| Brokers MQTT públicos: [EMQX](https://www.emqx.com/en/mqtt/public-mqtt5-broker), [HiveMQ](https://www.hivemq.com/mqtt/public-mqtt-broker/) e [Mosquitto](https://test.mosquitto.org/) (de terceiros, não do autor) | O "encontro" entre os PCs da mesma sala, **criptografado com AES-256-GCM** usando a senha da sala. Os brokers veem o seu IP e mensagens cifradas, não o conteúdo. A senha da sala nunca sai do seu PC | Com o app aberto |
+| Brokers MQTT públicos: [EMQX](https://www.emqx.com/en/mqtt/public-mqtt5-broker), [HiveMQ](https://www.hivemq.com/mqtt/public-mqtt-broker/) e [Mosquitto](https://test.mosquitto.org/) (de terceiros, não do autor) | O "encontro" entre os PCs da mesma sala, **criptografado com AES-256-GCM** usando a senha da sala. Os brokers veem o seu IP e mensagens cifradas, não o conteúdo. A senha da sala nunca sai do seu PC. As mesas de [poker](#sala-de-jogos-da-cha-chan) passam por aqui, com as cartas de cada um cifradas mais uma vez | Com o app aberto |
 | Brokers MQTT públicos, canal de presença | Um código curto de 5 caracteres que é compartilhado por cerca de mil contas do Discord, para o ícone de "usa o Charretecord" aparecer. Ele diz que alguém daquele grupo de contas usa o app, nunca quem. Não leva senha nem ID (os brokers, como qualquer servidor, veem o IP de quem conecta). Fica guardado nos brokers como mensagem retida, é renovado a cada 6 horas e os apps ignoram anúncios com mais de 30 dias | Com o app aberto |
 | Cloudflare (`cloudflare.com/cdn-cgi/trace`) | Nada além da própria conexão: só lê a hora certa da internet, para as mensagens da sala valerem por poucos minutos | Ao aplicar a senha da sala |
 | Servidores STUN do Google e da Cloudflare | O seu IP, para descobrir o caminho da conexão direta (como em qualquer chamada de vídeo pelo navegador) | Ao transmitir ou assistir |
@@ -478,7 +479,7 @@ A **Charrete-chan**, ou só **Cha-chan**, é a mascote do Charretecord. Ela apar
 | [radio-browser.info](https://www.radio-browser.info) e o servidor da rádio | Qual rádio está tocando e o seu IP, como ao abrir a rádio no navegador | Só com uma rádio na Charrete FM |
 | API do PokeCâmbio (`pokecambio.lyanjc.workers.dev`, de terceiros, não do autor) e GitHub (imagens dos pokémon, da [PokeAPI](https://pokeapi.co)) | Só o seu IP, como ao abrir um site: as cotações e os pokémon são consultados sem login e sem nada da sua conta | Só com a janela do PokeCâmbio aberta |
 
-As configurações (senha da sala, opções, estado da Cha-chan) ficam só no seu PC.
+As configurações (senha da sala, opções, estado da Cha-chan) e as moedas do poker ficam só no seu PC.
 
 ### Permissões e por que existem
 
@@ -560,11 +561,27 @@ Ouça músicas e vídeos do YouTube, links do Spotify ou rádios ao vivo junto c
 - Cada PC toca direto do YouTube ou da rádio: a música não gasta a internet de quem colocou.
 - Muitos vídeos que o dono bloqueia fora do YouTube voltam a tocar sozinhos em alguns segundos. Se não voltar, a Charrete FM avisa e pula para o próximo.
 
+## Sala de jogos da Cha-chan
+
+> Só no PC.
+
+Clique no ícone de jogos da Cha-chan, no topo do Discord. A sala tem dois jogos: o poker e o [PokeCâmbio](#pokecâmbio).
+
+**Poker da Cha-chan:** Texas Hold'em, de 2 a 9 pessoas, com ela de dealer.
+
+- **Para jogar com os amigos:** todos precisam estar na mesma chamada, com a mesma [senha da sala](#2-configurar-a-sala) e na versão 1.7.47 ou mais nova. Um abre a mesa e os outros sentam. Cada vez dura 45 segundos, e quem fica duas vezes seguidas sem jogar levanta da mesa.
+- **Nunca jogou?** Na primeira vez, a Cha-chan ensina numa mão guiada. Durante o jogo, você vê a ordem das mãos, o nome da sua, a chance de ganhar e se vale a pena pagar. Para rever, clique em **Aprender a jogar**.
+- **Contra a Cha-chan:** um treino só seu, com fichas de mentirinha. Não precisa de chamada nem de senha, e não gasta moedas.
+- **Moedas:** você recebe 5.000 grátis por dia, que não acumulam. O que lucrar na mesa vira moeda guardada, em qualquer servidor. São só da brincadeira: não valem dinheiro, não podem ser compradas e não passam para outro PC.
+- **Gorjeta:** quem ganha a mão pode agradecer a dealer com 5%, 10% ou 25% do que ganhou. Se a gorjeta for boa, ela retribui.
+
+O PC de quem abre a mesa embaralha e confere as jogadas, então ele conhece todas as cartas. Jogue com quem você confia.
+
 ## PokeCâmbio
 
 > Só no PC.
 
-A cotação de cada moeda do mundo em reais vira um número da Pokédex: 1 dólar = R$ 5,68 → **568**, o pokémon do dia do dólar. Clique no ícone da Cha-chan com a pokébola, no topo do Discord, e o PokeCâmbio abre numa janela própria.
+A cotação de cada moeda do mundo em reais vira um número da Pokédex: 1 dólar = R$ 5,68 → **568**, o pokémon do dia do dólar. Abra a [sala de jogos](#sala-de-jogos-da-cha-chan), no topo do Discord, e escolha o PokeCâmbio: ele abre numa janela própria.
 
 - **Consultar:** as 158 moedas, com o pokémon de cada uma. Veja o pokémon e passe dicas para os amigos adivinharem: inicial, tipos, estágio, textos da Pokédex e linha evolutiva, com os nomes escondidos. Dá para copiar cada dica ou todas juntas, já com spoiler do Discord.
 - **Desafio da Cha-chan:** ela sorteia uma moeda e você adivinha o pokémon. Número, inicial, tipos e estágio vêm de graça; cada dica a mais custa 15 pontos. Ao digitar, aparecem os pokémon com aquelas letras.
