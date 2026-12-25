@@ -48,6 +48,20 @@ Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/radioagencia-nacional
 
 ## Notas de atualização
 
+### 1.7.48 · Fotos e câmeras no poker · Atualização
+
+<sub>25/12/2026</sub>
+
+*A mesa da Cha-chan mostra a foto de cada pessoa e, com a câmera aberta, ela ao vivo no lugar da foto.*
+
+#### Novidades
+
+- Câmera no poker: quem abre a câmera do Charretecord na chamada aparece ao vivo no seu lugar da mesa. Vale também a do Discord, nos países em que ele libera o vídeo neste tipo de app. No treino contra a Cha-chan, a sua também aparece.
+
+#### Melhorias
+
+- Cada lugar da mesa mostra a foto da pessoa no Discord, também para quem usa a foto padrão.
+
 ### 1.7.47 · Sala de jogos da Cha-chan · Atualização
 
 <sub>24/12/2026</sub>

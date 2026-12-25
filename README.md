@@ -574,6 +574,7 @@ Clique no ícone de jogos da Cha-chan, no topo do Discord. A sala tem dois jogos
 - **Contra a Cha-chan:** um treino só seu, com fichas de mentirinha. Não precisa de chamada nem de senha, e não gasta moedas.
 - **Moedas:** você recebe 5.000 grátis por dia, que não acumulam. O que lucrar na mesa vira moeda guardada, em qualquer servidor. São só da brincadeira: não valem dinheiro, não podem ser compradas e não passam para outro PC.
 - **Gorjeta:** quem ganha a mão pode agradecer a dealer com 5%, 10% ou 25% do que ganhou. Se a gorjeta for boa, ela retribui.
+- **Fotos e câmeras:** cada lugar mostra a foto da pessoa no Discord. Quem liga a [câmera do Charretecord](#8-câmera) aparece ao vivo no lugar da foto, para quem já está vendo a câmera dela na chamada. Vale também a do Discord, nos países em que ele libera o vídeo neste tipo de app.
 
 O PC de quem abre a mesa embaralha e confere as jogadas, então ele conhece todas as cartas. Jogue com quem você confia.
 
